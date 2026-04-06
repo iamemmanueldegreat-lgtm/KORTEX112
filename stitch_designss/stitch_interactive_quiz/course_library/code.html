@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#0e0e0e",
+              "on-tertiary-fixed-variant": "#675700",
+              "on-surface-variant": "#adaaaa",
+              "inverse-primary": "#546600",
+              "error-container": "#b92902",
+              "secondary": "#9093ff",
+              "on-error-container": "#ffd2c8",
+              "primary-fixed": "#d1fc00",
+              "on-primary-fixed-variant": "#556800",
+              "on-primary-fixed": "#3c4a00",
+              "on-primary": "#546600",
+              "on-primary-container": "#4c5d00",
+              "on-background": "#ffffff",
+              "surface-bright": "#2c2c2c",
+              "tertiary": "#ffeb9c",
+              "surface-container": "#1a1919",
+              "primary": "#f4ffc6",
+              "primary-dim": "#c7ef00",
+              "tertiary-container": "#fcdc43",
+              "on-surface": "#ffffff",
+              "on-secondary-fixed": "#160bae",
+              "tertiary-fixed": "#fcdc43",
+              "primary-fixed-dim": "#c4ec00",
+              "surface-container-highest": "#262626",
+              "on-tertiary-container": "#5c4e00",
+              "on-secondary-fixed-variant": "#3a3ac8",
+              "tertiary-dim": "#edce35",
+              "surface-container-lowest": "#000000",
+              "tertiary-fixed-dim": "#edce35",
+              "on-tertiary": "#665600",
+              "error-dim": "#d53d18",
+              "surface-variant": "#262626",
+              "outline-variant": "#494847",
+              "on-tertiary-fixed": "#473b00",
+              "on-error": "#450900",
+              "outline": "#777575",
+              "secondary-fixed-dim": "#bdbeff",
+              "inverse-surface": "#fcf8f8",
+              "inverse-on-surface": "#565554",
+              "background": "#0e0e0e",
+              "secondary-container": "#2f2ebe",
+              "secondary-dim": "#6063ee",
+              "surface-tint": "#f4ffc6",
+              "surface-container-high": "#201f1f",
+              "surface": "#0e0e0e",
+              "primary-container": "#d1fc00",
+              "on-secondary-container": "#ccccff",
+              "secondary-fixed": "#cdcdff",
+              "surface-container-low": "#131313",
+              "on-secondary": "#080079",
+              "error": "#ff7351"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0e0e0e;
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #f4ffc6 0%, #d1fc00 100%);
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            background: rgba(26, 25, 25, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-[#0e0e0e] shadow-[0_1px_0_0_rgba(255,255,255,0.05)] z-50 flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-primary-container/20">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a young student with a clean tech aesthetic background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQwT7Ftkz69BK2xK0oas1xYxYESjWH3Y5oRgM_bw5yazWTZTmwQ0K3DEPv82IA4RllujwpOyPUGJQA87irda_ICmEN1fo_MkZ4MqIP5UASszdyJAzMiH6ZlLKNFAWw7cx2tjdVulVYZVx8-vWsGXRYcc01u1huCn9THTtsv45aQ8fhgXq3Ncgw4UFTayJmgQ4agVnQqH-n99A7JSksYOHiOsUCAXKxhJa47FIlDGKzmJvljI38o1s_hRrPdUqE-MbU9UlBbc52QtP7"/>
+</div>
+<span class="text-xl font-black italic text-[#d1fc00] tracking-[-0.04em] font-headline uppercase">KORTEX AI</span>
+</div>
+<button class="text-[#d1fc00] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined">bolt</span>
+</button>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-8">
+<!-- Hero Section / Search -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-10">
+<div class="max-w-2xl">
+<h1 class="text-5xl md:text-6xl font-bold tracking-tighter text-white mb-4 leading-none">
+                        Forge Your <span class="text-primary-container">Intellect</span>
+</h1>
+<p class="text-on-surface-variant text-lg max-w-md">
+                        Access high-performance learning modules designed for the next generation of engineers and scientists.
+                    </p>
+</div>
+<div class="flex-grow max-w-md w-full">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-on-surface-variant group-focus-within:text-primary-container transition-colors">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="w-full bg-surface-container-highest border-none rounded-xl py-4 pl-12 pr-4 text-white placeholder:text-on-surface-variant/50 focus:ring-2 focus:ring-secondary/50 transition-all outline-none" placeholder="Search algorithms, physics, or arts..." type="text"/>
+</div>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 rounded-full bg-primary-container text-on-primary-container text-sm font-bold tracking-widest uppercase transition-all hover:shadow-[0_0_15px_rgba(209,252,0,0.3)]">All Modules</button>
+<button class="px-6 py-2 rounded-full bg-surface-container text-white/70 text-sm font-bold tracking-widest uppercase border border-white/5 hover:border-primary-container/50 hover:text-white transition-all">Engineering</button>
+<button class="px-6 py-2 rounded-full bg-surface-container text-white/70 text-sm font-bold tracking-widest uppercase border border-white/5 hover:border-primary-container/50 hover:text-white transition-all">Science</button>
+<button class="px-6 py-2 rounded-full bg-surface-container text-white/70 text-sm font-bold tracking-widest uppercase border border-white/5 hover:border-primary-container/50 hover:text-white transition-all">Arts</button>
+</div>
+</section>
+<!-- Course Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Course Card 1: Data Structures -->
+<div class="group relative bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-4px]">
+<div class="aspect-video w-full overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110" data-alt="abstract coding background with glowing neon green lines representing data structures and algorithms" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0RXDYjyEUlBYcr-VTdhG83diSHJAT8sdbR82caeCGEjfehRfVz2ZPmKp4XR_S_cbKDv8u10ya1XcFfrOUtFlQVlLa-C2ClSN_HHagp8IkK_Z9Uj8AHc9hJGIriQKbv__GrFPp4O8bVN9nJiYc1rGq5TreHsjaYCbzeRkbtnvB7r-I9TSj_NTiCpdx0yyOHEgstzBhuR-ITN-bWCbnFe6voA9YPUyJmgaC6ZcNekaFQ4Z5qbaZcoNUzNs1SaqoAuNnu0X9nvjy2tdi"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent opacity-90"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary/20 backdrop-blur-md text-secondary text-[10px] font-bold tracking-tighter uppercase rounded border border-secondary/30">Engineering</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold tracking-tight text-white group-hover:text-primary-container transition-colors">CSC 201: Data Structures</h3>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Master the fundamental architectures of modern computing. From linked lists to complex graph algorithms.</p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a focused student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzlBH-WKCw2kR7le5r7cg8Gubt3ajU4Qwnvlyz_U0BTihqYZHYcgFkY4_7zaTRVQzCQvsgHET92TAnWBhQvtzy_54Y--5iY-J2ATjSkliUHSC9yH4F8my-c3NEGZAJmdINYSJwpTfMXCPx_bijryvoxRzpa-t6oK35mcWVKUqp_7IdYAyDEEJ1Bk5kEhRlTDUwMiK9Sn5h7VqKCxvU4alBefd0FG2R0CUzUyJcUdbjm0WFnFVu3EoroSllOPCbGteFcpHfLNc78Ti4"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a smiling female student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAi_kjMr8Gp-HOOBKbyv_LwBRgGwNniBxxpa24Y9lLQL9yo52eEy-m3xvoVRPDD0gch6tBmxgG8nXnfwDWT4gtwB9RdCS69khELC1dGA-BTgwBnncKAFQW9JxqEuRuEUz1yUe3edYehov50uVx64528T4QzLrV0C__hNAf-BHKsUxdVWBrI520KXnYfMitWmBBV7VZEfzuY9cWkYObg-MuZo4zlP0M5hk1yfszdrVa8obzMA7mRA4E12jRAxAXUVrrf8-D5DAqz4mMQ"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface-container-low bg-surface-container-highest flex items-center justify-center text-[10px] font-bold">+12</div>
+</div>
+<button class="flex items-center gap-2 text-primary-container text-sm font-bold tracking-widest uppercase group/btn">
+                            Initialize 
+                            <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 2: Calculus -->
+<div class="group relative bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-4px]">
+<div class="aspect-video w-full overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110" data-alt="complex mathematical equations and calculus formulas floating in a deep black 3d space with subtle light trails" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqA_Z7Wtc9PuV3VdIj_v0EwqxNCgpcV9pBIQ1eYTq7iIg19OcKM7zIhOYomJeCePF3UBHat1vvHTf6vQoDDmuNo2_SQ1HzjM8OByyod-Hrr03PGtHKIdaI9QATbQ28_gzC_KaO5mGc5wqarCEtMEBDFdg9IX8tgyx-UEHavLhcHZ-kkdJ68v2BiFj4XasvjhONV1p_TCV1tP8jA5FNbHQsgUFHfpMAbHMHjenIMM6paCVLUg8e4UjXuRYQIm9vuvgk3S8SSs5idGho"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent opacity-90"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary/20 backdrop-blur-md text-secondary text-[10px] font-bold tracking-tighter uppercase rounded border border-secondary/30">Science</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold tracking-tight text-white group-hover:text-primary-container transition-colors mb-2">MTH 101: Calculus</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">The language of change. Explore limits, derivatives, and the fundamental beauty of integration.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-sm">schedule</span>
+<span class="text-xs text-on-surface-variant font-medium">12 Modules</span>
+</div>
+<button class="flex items-center gap-2 text-primary-container text-sm font-bold tracking-widest uppercase group/btn">
+                            Initialize 
+                            <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 3: Physics -->
+<div class="group relative bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-4px]">
+<div class="aspect-video w-full overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110" data-alt="futuristic physics visualization of subatomic particles colliding with vibrant energy sparks against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz2-JZqgJohh1vYYmJTSSo4nG1iCyZV57Z18rh83whHa1xoyUI_9jFP4sv6o8sBxOocjCc1pu346a53_yJfVRS6p8VDfBy82mTJ8rvmHsHETS8WP53uyVAguSIh0BmFXZh1unw-iYPhUiEAhkffnC0WY3k7mn4IM5LQxjb2IKd2sg2_YY91btd1dI2YwRmU8iRWerwaeIoNk004putqcEULKCpJFXCo4c6kXi4OCQqUSFdTjyZtx_I2mtux5pfn6rl0A9wtzYampDc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent opacity-90"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary/20 backdrop-blur-md text-secondary text-[10px] font-bold tracking-tighter uppercase rounded border border-secondary/30">Science</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold tracking-tight text-white group-hover:text-primary-container transition-colors mb-2">PHY 102: Physics</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Unlocking the mechanics of the universe. From classical dynamics to electromagnetism.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-sm">workspace_premium</span>
+<span class="text-xs text-on-surface-variant font-medium">Certification</span>
+</div>
+<button class="flex items-center gap-2 text-primary-container text-sm font-bold tracking-widest uppercase group/btn">
+                            Initialize 
+                            <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 4: UI/UX Design (Arts context) -->
+<div class="group relative bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-4px]">
+<div class="aspect-video w-full overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110" data-alt="clean minimalist interface design components floating with soft shadows and elegant typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGKmbEVaEsX0uwIsyYCLOgO9BrjekcV5CHwwDST1VU4it7K8b0kGF_DxEJWjUb6RtIZpyUFASmFbNFE80oJqOoP-Kgqb_f_YKz-xw4TyxswsMeqEdDCOa9hilfFd3uORFrLWwuYjEJMYOzTt5HZNIt-1u8t6Z2s2sYWupLHQsuawlEG88WGfwkMpYroFvmPgz28qI8fsR8vuzvSPFw6rp7VV9_dUkJI6mPj3tQ7m33axxaRQyXKm8JGqax_LNJbFsunP3GWrU_2l88"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent opacity-90"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary/20 backdrop-blur-md text-secondary text-[10px] font-bold tracking-tighter uppercase rounded border border-secondary/30">Arts</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold tracking-tight text-white group-hover:text-primary-container transition-colors mb-2">ART 304: UI Design</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Master the kinetic lens. Learn high-performance visual communication and interaction design.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-sm">bolt</span>
+<span class="text-xs text-on-surface-variant font-medium">Fast Track</span>
+</div>
+<button class="flex items-center gap-2 text-primary-container text-sm font-bold tracking-widest uppercase group/btn">
+                            Initialize 
+                            <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Section for Recommended -->
+<section class="mt-20">
+<h2 class="text-3xl font-bold tracking-tighter mb-8 uppercase">Growth <span class="text-secondary">Nodes</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[500px]">
+<div class="md:col-span-2 md:row-span-2 bg-surface-container rounded-xl p-8 flex flex-col justify-between relative overflow-hidden group">
+<div class="relative z-10">
+<span class="text-xs font-bold tracking-widest text-primary-container uppercase mb-2 block">Featured Path</span>
+<h3 class="text-4xl font-bold tracking-tighter leading-tight mb-4">The Neural Architecture Series</h3>
+<p class="text-on-surface-variant max-w-sm">A deep dive into artificial intelligence, from basic perceptrons to transformer models.</p>
+</div>
+<button class="relative z-10 w-fit kinetic-gradient text-on-primary-container px-8 py-3 rounded-lg font-bold tracking-widest uppercase transition-transform active:scale-95">Begin Journey</button>
+<div class="absolute right-[-10%] bottom-[-10%] opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-[200px] text-primary-container" style="font-variation-settings: 'FILL' 1;">architecture</span>
+</div>
+</div>
+<div class="md:col-span-2 bg-secondary/10 border border-secondary/20 rounded-xl p-6 flex items-center justify-between">
+<div>
+<h4 class="font-bold text-white uppercase tracking-widest mb-1">Pulse Score</h4>
+<p class="text-3xl font-black text-secondary tracking-tighter">98.4%</p>
+</div>
+<div class="w-16 h-16 rounded-full border-4 border-secondary/30 flex items-center justify-center relative">
+<div class="absolute inset-0 rounded-full border-t-4 border-secondary animate-spin-slow"></div>
+<span class="material-symbols-outlined text-secondary">insights</span>
+</div>
+</div>
+<div class="md:col-span-1 bg-surface-container rounded-xl p-6 flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-primary-container mb-2 text-3xl">workspace_premium</span>
+<h4 class="font-bold text-white text-xs uppercase tracking-widest">Elite Member</h4>
+<p class="text-white/40 text-[10px] mt-1">LVL 42 ARCHITECT</p>
+</div>
+<div class="md:col-span-1 bg-surface-container-highest rounded-xl p-6 flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-error mb-2 text-3xl">show_chart</span>
+<h4 class="font-bold text-white text-xs uppercase tracking-widest">Growth Spurt</h4>
+<p class="text-white/40 text-[10px] mt-1">+14% THIS WEEK</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#000000]/80 backdrop-blur-xl z-50 border-t border-white/5 shadow-[0_-8px_24px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-[#d1fc00] drop-shadow-[0_0_8px_rgba(209,252,0,0.4)] group active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">architecture</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase">Forge</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white transition-colors group active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">insights</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase">Pulse</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white transition-colors group active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">show_chart</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase">Growth</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white transition-colors group active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">workspace_premium</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase">Elite</span>
+</a>
+</nav>
+<!-- Contextual FAB -->
+<button class="fixed bottom-24 right-6 w-14 h-14 kinetic-gradient rounded-full shadow-[0_0_20px_rgba(209,252,0,0.5)] flex items-center justify-center text-on-primary-container z-40 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+</button>
+</body></html>

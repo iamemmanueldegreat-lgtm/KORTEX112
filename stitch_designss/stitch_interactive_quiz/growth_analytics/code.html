@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#0e0e0e",
+              "on-tertiary-fixed-variant": "#675700",
+              "on-surface-variant": "#adaaaa",
+              "inverse-primary": "#546600",
+              "error-container": "#b92902",
+              "secondary": "#9093ff",
+              "on-error-container": "#ffd2c8",
+              "primary-fixed": "#d1fc00",
+              "on-primary-fixed-variant": "#556800",
+              "on-primary-fixed": "#3c4a00",
+              "on-primary": "#546600",
+              "on-primary-container": "#4c5d00",
+              "on-background": "#ffffff",
+              "surface-bright": "#2c2c2c",
+              "tertiary": "#ffeb9c",
+              "surface-container": "#1a1919",
+              "primary": "#f4ffc6",
+              "primary-dim": "#c7ef00",
+              "tertiary-container": "#fcdc43",
+              "on-surface": "#ffffff",
+              "on-secondary-fixed": "#160bae",
+              "tertiary-fixed": "#fcdc43",
+              "primary-fixed-dim": "#c4ec00",
+              "surface-container-highest": "#262626",
+              "on-tertiary-container": "#5c4e00",
+              "on-secondary-fixed-variant": "#3a3ac8",
+              "tertiary-dim": "#edce35",
+              "surface-variant": "#262626",
+              "outline-variant": "#494847",
+              "on-tertiary-fixed": "#473b00",
+              "on-error": "#450900",
+              "outline": "#777575",
+              "secondary-fixed-dim": "#bdbeff",
+              "inverse-surface": "#fcf8f8",
+              "inverse-on-surface": "#565554",
+              "background": "#0e0e0e",
+              "secondary-container": "#2f2ebe",
+              "secondary-dim": "#6063ee",
+              "surface-tint": "#f4ffc6",
+              "surface-container-high": "#201f1f",
+              "surface": "#0e0e0e",
+              "primary-container": "#d1fc00",
+              "on-secondary-container": "#ccccff",
+              "secondary-fixed": "#cdcdff",
+              "surface-container-low": "#131313",
+              "on-secondary": "#080079",
+              "error": "#ff7351"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-line {
+            filter: drop-shadow(0 0 8px rgba(209, 252, 0, 0.6));
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #f4ffc6 0%, #d1fc00 100%);
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            background: rgba(26, 25, 25, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="w-full top-0 sticky bg-[#0e0e0e] shadow-[0_1px_0_0_rgba(255,255,255,0.05)] z-50 flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border border-white/10">
+<img class="w-full h-full object-cover" data-alt="professional headshot of a young male student with a focused expression, high-end studio lighting, minimalist dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcaer8CY0ZU1Wy3hu8ozhEasWBfyllc8K9n5p1wwz30QJfdmpr7a0FlvJDx4wnAK_VlF1tWgcxcyPCBgNjxdaBArz6WcDUWi2_6qKOCsHZ4K5uVTE_XP83g1ZouMuOIs7ImrolwccvRv8YMc-WgQQVaHxc7sD3Bgju9XW_QtSbXiM7A9OCXHQ_ebVQhykVbWKBm498W1OKHm8vyQhz8VxxGSKAYZQ8LrhLjfFvUaaavH32cTpxMnPeUSU5LmmgXQktozNebjU8LDly"/>
+</div>
+<span class="text-xl font-black italic text-[#d1fc00] tracking-[-0.04em] font-['Plus_Jakarta_Sans'] uppercase">KORTEX AI</span>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-white/70 hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined">bolt</span>
+</button>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-6 pt-8 pb-32">
+<!-- Header Section -->
+<header class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<span class="text-primary-container font-label text-[10px] font-medium tracking-[0.2em] uppercase mb-2 block">Performance Analytics</span>
+<h1 class="text-5xl md:text-7xl font-headline font-bold tracking-tighter leading-none">Growth Engine</h1>
+</div>
+<div class="flex gap-2">
+<div class="px-4 py-2 bg-surface-container rounded-lg border-l-2 border-secondary">
+<span class="block text-[10px] text-on-surface-variant uppercase tracking-widest font-medium">Session Rank</span>
+<span class="text-xl font-bold tracking-tight">Elite Tier</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Main Pulse Chart -->
+<div class="md:col-span-8 bg-surface-container rounded-xl p-8 relative overflow-hidden group">
+<div class="flex justify-between items-start mb-12">
+<div>
+<h3 class="text-2xl font-bold tracking-tight mb-1">Knowledge Pulse</h3>
+<p class="text-on-surface-variant text-sm">Real-time synaptic retention mapping</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container glow-line"></span>
+<span class="text-[10px] uppercase tracking-wider font-semibold">Active Gain</span>
+</div>
+</div>
+</div>
+<!-- SVG Pulse Chart Visualization -->
+<div class="h-64 w-full relative">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 800 200">
+<!-- Background Grid -->
+<line stroke="white" stroke-opacity="0.03" stroke-width="1" x1="0" x2="800" y1="50" y2="50"></line>
+<line stroke="white" stroke-opacity="0.03" stroke-width="1" x1="0" x2="800" y1="100" y2="100"></line>
+<line stroke="white" stroke-opacity="0.03" stroke-width="1" x1="0" x2="800" y1="150" y2="150"></line>
+<!-- Pulse Path -->
+<path class="glow-line" d="M0,160 Q100,140 200,150 T400,80 T600,110 T800,40" fill="none" stroke="#d1fc00" stroke-linecap="round" stroke-width="4"></path>
+<!-- Area Fill -->
+<path d="M0,160 Q100,140 200,150 T400,80 T600,110 T800,40 V200 H0 Z" fill="url(#gradient-pulse)" fill-opacity="0.1"></path>
+<defs>
+<lineargradient id="gradient-pulse" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#d1fc00"></stop>
+<stop offset="100%" stop-color="#d1fc00" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<!-- Data Points -->
+<circle class="glow-line" cx="400" cy="80" fill="#d1fc00" r="6"></circle>
+<circle class="glow-line" cx="800" cy="40" fill="#d1fc00" r="6"></circle>
+</svg>
+<!-- Chart Labels -->
+<div class="absolute bottom-0 w-full flex justify-between pt-4 text-[10px] text-on-surface-variant font-medium tracking-widest uppercase">
+<span>Mon</span>
+<span>Tue</span>
+<span>Wed</span>
+<span>Thu</span>
+<span>Fri</span>
+<span>Sat</span>
+<span>Sun</span>
+</div>
+</div>
+</div>
+<!-- Knowledge Gain Stats -->
+<div class="md:col-span-4 flex flex-col gap-6">
+<!-- Percentage Card -->
+<div class="bg-surface-container rounded-xl p-8 kinetic-gradient text-on-primary-container relative overflow-hidden">
+<div class="relative z-10">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase opacity-70 block mb-4">Knowledge Gain</span>
+<div class="flex items-baseline gap-2">
+<span class="text-7xl font-black tracking-tighter italic">84%</span>
+<span class="material-symbols-outlined font-bold text-3xl">trending_up</span>
+</div>
+<p class="mt-4 text-sm font-medium leading-tight max-w-[200px]">You've surpassed 92% of students in Cognitive Architecture this week.</p>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -right-8 -bottom-8 opacity-10">
+<span class="material-symbols-outlined text-[180px]" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+</div>
+<!-- Study Minutes Card -->
+<div class="bg-surface-container rounded-xl p-8 border border-white/5">
+<span class="text-[10px] text-on-surface-variant font-bold tracking-[0.2em] uppercase block mb-6">Weekly Focus</span>
+<div class="flex items-center gap-6">
+<div class="relative w-20 h-20 flex items-center justify-center">
+<svg class="w-full h-full -rotate-90">
+<circle class="text-white/5" cx="40" cy="40" fill="transparent" r="36" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-secondary glow-line" cx="40" cy="40" fill="transparent" r="36" stroke="currentColor" stroke-dasharray="226" stroke-dashoffset="45" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<span class="absolute text-lg font-bold">81%</span>
+</div>
+<div>
+<span class="text-3xl font-bold block">1,240</span>
+<span class="text-sm text-on-surface-variant">Minutes studied</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Skill Nodes Section -->
+<div class="md:col-span-12 mt-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Skill Card 1 -->
+<div class="bg-surface-container-low p-6 rounded-lg group hover:bg-surface-container transition-colors">
+<div class="flex justify-between items-center mb-4">
+<span class="material-symbols-outlined text-secondary">psychology</span>
+<span class="text-[10px] text-primary-container font-bold tracking-widest uppercase">+12%</span>
+</div>
+<h4 class="font-bold mb-1">Neural Logic</h4>
+<div class="w-full h-1 bg-white/5 rounded-full overflow-hidden mt-3">
+<div class="h-full bg-secondary w-[65%] rounded-full"></div>
+</div>
+</div>
+<!-- Skill Card 2 -->
+<div class="bg-surface-container-low p-6 rounded-lg group hover:bg-surface-container transition-colors">
+<div class="flex justify-between items-center mb-4">
+<span class="material-symbols-outlined text-primary-container">database</span>
+<span class="text-[10px] text-primary-container font-bold tracking-widest uppercase">+8%</span>
+</div>
+<h4 class="font-bold mb-1">Data Synthesis</h4>
+<div class="w-full h-1 bg-white/5 rounded-full overflow-hidden mt-3">
+<div class="h-full bg-primary-container w-[42%] rounded-full"></div>
+</div>
+</div>
+<!-- Skill Card 3 -->
+<div class="bg-surface-container-low p-6 rounded-lg group hover:bg-surface-container transition-colors">
+<div class="flex justify-between items-center mb-4">
+<span class="material-symbols-outlined text-error">dynamic_feed</span>
+<span class="text-[10px] text-on-surface-variant font-bold tracking-widest uppercase">Stable</span>
+</div>
+<h4 class="font-bold mb-1">System Design</h4>
+<div class="w-full h-1 bg-white/5 rounded-full overflow-hidden mt-3">
+<div class="h-full bg-surface-container-highest w-[88%] rounded-full"></div>
+</div>
+</div>
+<!-- Skill Card 4 -->
+<div class="bg-surface-container-low p-6 rounded-lg group hover:bg-surface-container transition-colors">
+<div class="flex justify-between items-center mb-4">
+<span class="material-symbols-outlined text-secondary">terminal</span>
+<span class="text-[10px] text-primary-container font-bold tracking-widest uppercase">+24%</span>
+</div>
+<h4 class="font-bold mb-1">Rapid Prototyping</h4>
+<div class="w-full h-1 bg-white/5 rounded-full overflow-hidden mt-3">
+<div class="h-full bg-secondary w-[30%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Motivational Insight -->
+<div class="md:col-span-12 mt-6">
+<div class="glass-panel p-10 rounded-xl border border-white/5 flex flex-col md:flex-row items-center gap-10">
+<div class="w-24 h-24 flex-shrink-0 bg-surface-container-highest rounded-full flex items-center justify-center border-4 border-primary-container/20">
+<span class="material-symbols-outlined text-primary-container text-4xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div class="text-center md:text-left">
+<h3 class="text-2xl font-bold mb-2">Architecting Your Potential</h3>
+<p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">
+                            Your performance in <span class="text-white font-semibold">Recursive Thinking</span> is in the top 0.5% globally. Keep this momentum to unlock the <span class="text-primary-container">Quantum Specialist</span> certification by next Friday.
+                        </p>
+</div>
+<div class="md:ml-auto">
+<button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-lg font-bold tracking-tight hover:opacity-90 active:scale-95 transition-all shadow-[0_0_20px_rgba(209,252,0,0.2)]">
+                            Launch Next Sprint
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#000000]/80 backdrop-blur-xl z-50 border-t border-white/5 shadow-[0_-8px_24px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">architecture</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase">Forge</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">insights</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase">Pulse</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#d1fc00] drop-shadow-[0_0_8px_rgba(209,252,0,0.4)] active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">show_chart</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase">Growth</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">workspace_premium</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase">Elite</span>
+</a>
+</nav>
+</body></html>

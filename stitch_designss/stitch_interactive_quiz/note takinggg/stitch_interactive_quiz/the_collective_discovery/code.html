@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Collective Discovery | Kortex AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#675700",
+                    "tertiary": "#ffeb9c",
+                    "on-tertiary-fixed": "#473b00",
+                    "on-background": "#ffffff",
+                    "primary-fixed": "#d1fc00",
+                    "surface-container-low": "#131313",
+                    "on-secondary-fixed-variant": "#3a3ac8",
+                    "on-secondary-fixed": "#160bae",
+                    "secondary-container": "#2f2ebe",
+                    "tertiary-fixed-dim": "#edce35",
+                    "outline": "#777575",
+                    "surface-container-high": "#201f1f",
+                    "on-primary-fixed": "#3c4a00",
+                    "error-dim": "#d53d18",
+                    "surface-dim": "#0e0e0e",
+                    "on-tertiary": "#665600",
+                    "secondary": "#9093ff",
+                    "error": "#ff7351",
+                    "on-surface-variant": "#adaaaa",
+                    "on-primary-fixed-variant": "#556800",
+                    "outline-variant": "#494847",
+                    "inverse-surface": "#fcf8f8",
+                    "surface-tint": "#f4ffc6",
+                    "secondary-fixed": "#cdcdff",
+                    "tertiary-container": "#fcdc43",
+                    "secondary-dim": "#6063ee",
+                    "primary-fixed-dim": "#c4ec00",
+                    "surface-bright": "#2c2c2c",
+                    "on-secondary": "#080079",
+                    "on-secondary-container": "#ccccff",
+                    "primary": "#f4ffc6",
+                    "error-container": "#b92902",
+                    "surface-container-lowest": "#000000",
+                    "surface-container-highest": "#262626",
+                    "on-primary": "#546600",
+                    "surface-variant": "#262626",
+                    "background": "#0e0e0e",
+                    "secondary-fixed-dim": "#bdbeff",
+                    "inverse-primary": "#546600",
+                    "inverse-on-surface": "#565554",
+                    "primary-container": "#d1fc00",
+                    "primary-dim": "#c7ef00",
+                    "surface-container": "#1a1919",
+                    "on-tertiary-container": "#5c4e00",
+                    "on-surface": "#ffffff",
+                    "on-error": "#450900",
+                    "tertiary-fixed": "#fcdc43",
+                    "on-error-container": "#ffd2c8",
+                    "on-primary-container": "#4c5d00",
+                    "tertiary-dim": "#edce35",
+                    "surface": "#0e0e0e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0e0e0e; color: #ffffff; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .kinetic-card-glow:hover { box-shadow: 0px 0px 24px rgba(209, 252, 0, 0.15); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-[#0e0e0e] flex justify-between items-center px-6 h-16 w-full fixed top-0 z-[60] backdrop-blur-20px">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#d1fc00] cursor-pointer">menu</span>
+<h1 class="font-bold text-[#d1fc00] text-xl tracking-tighter">Collective</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#d1fc00] cursor-pointer">search</span>
+</div>
+</header>
+<main class="pt-16 max-w-7xl mx-auto px-4 md:px-8">
+<!-- Hero Section -->
+<section class="mt-12 mb-16 relative overflow-hidden rounded-xl bg-surface-container-lowest h-[320px] flex items-center px-8 border-l-4 border-primary-container">
+<div class="absolute inset-0 opacity-20">
+<img alt="" class="w-full h-full object-cover" data-alt="abstract digital network connections with glowing neon nodes and data streams against a dark space background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANW5DkYNFh2dY_fcHAjvi_mAteHx379wHflZCwDBtKjMYnCmYZoETWPqycJzy8KbXcbd6gMFE294sPk_0299X680ked30Xvl1Wx6TBzScJ3lH-I5PqIEq6lnYZ7q6DL-dXZU6vwbsvvTWCjT45SEAKuj4XczNLZ1paro8OQJ_78hynzvCFWeK1QFmlnGrEDbg--jMPHcZ2AGm5RtXMyTsicwaHykEkFe0NOE8GLDL57d6ba3HyBik5Xhk3KHGWwmw4f7r9okeF3Wcw"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<span class="font-label text-primary-container text-[10px] uppercase tracking-[0.2em] mb-4 block">Discovery Protocol v2.4</span>
+<h2 class="text-5xl md:text-7xl font-headline font-bold tracking-tighter leading-none mb-6">Discover The <span class="text-primary-container">Collective</span></h2>
+<p class="text-on-surface-variant text-lg max-w-md leading-relaxed">High-performance study clusters built for precision engineering, pure sciences, and collaborative research.</p>
+</div>
+</section>
+<!-- Category Filter -->
+<div class="flex gap-4 overflow-x-auto no-scrollbar mb-10 pb-2">
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-lg font-label font-bold text-xs uppercase tracking-wider whitespace-nowrap">All Units</button>
+<button class="bg-surface-container hover:bg-surface-container-high text-on-surface px-6 py-2 rounded-lg font-label font-medium text-xs uppercase tracking-wider whitespace-nowrap transition-colors border-l-2 border-transparent hover:border-secondary">Engineering</button>
+<button class="bg-surface-container hover:bg-surface-container-high text-on-surface px-6 py-2 rounded-lg font-label font-medium text-xs uppercase tracking-wider whitespace-nowrap transition-colors border-l-2 border-transparent hover:border-secondary">Pure Sciences</button>
+<button class="bg-surface-container hover:bg-surface-container-high text-on-surface px-6 py-2 rounded-lg font-label font-medium text-xs uppercase tracking-wider whitespace-nowrap transition-colors border-l-2 border-transparent hover:border-secondary">General Reading</button>
+<button class="bg-surface-container hover:bg-surface-container-high text-on-surface px-6 py-2 rounded-lg font-label font-medium text-xs uppercase tracking-wider whitespace-nowrap transition-colors border-l-2 border-transparent hover:border-secondary">Neuro-Linguistics</button>
+</div>
+<!-- Bento Grid Communities -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-20">
+<!-- Community Card 1 (Large Feature) -->
+<div class="md:col-span-8 bg-surface-container-low rounded-xl overflow-hidden flex flex-col md:flex-row kinetic-card-glow transition-all duration-300 group cursor-pointer border border-white/5">
+<div class="md:w-2/5 relative h-48 md:h-auto overflow-hidden">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="extreme close up of microchip circuitry with green neon lighting glowing in the traces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkUvfjcWjgcoiEZ9lGlq4J7hjugW2x_ty3n3cWnxqSO_7jvnGWvco66rHjYdVfx21iKY0CeTIQjYpQxcfeHlLNyVmSQjwLlkHY90-0h3Nwd4qeZA2uXBqORSgVsDVovdawmxUcoqsGWEezFeLXOYeZqD1LZQKqgXfZXY5ojSNevXJiBi3yGbC0RX-PJ_zTyZIyYS0cpK8u9sBUrDm4ccQ-E7bPeheZNOL31p8QDovYy86fRFl9xyFg9ivBL9jnWVI9w_Z_vt4-6M4m"/>
+<div class="absolute top-4 left-4 bg-primary-container/90 backdrop-blur text-on-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Engineering</div>
+</div>
+<div class="p-8 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-headline font-semibold tracking-tight">Quantum Computing Forge</h3>
+<div class="flex items-center gap-1 text-primary-container">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span class="font-label text-xs">1.2K</span>
+</div>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-6">Advanced exploration into superconducting qubits, quantum error correction, and algorithmic efficiency. Join the elite cluster of engineers pushing the limits of silicon.</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-surface-container-low overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="professional portrait of a woman engineer in a modern setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXRde1CEhSdbe7Bt8tkI0iOoKrpIuUccgyRRHoO24gLpoBBeFU4xGcYFfMZRp5s6EA6r4wLrKfa-xp2ufAdYsROPaM_cJv7chog__0Y1nUilR1w16ujTrKFRRckH0GASO98uhCCITvZzJ5NZu34m4svyoFVOyuYobMoncCUsZCWMfx1-E2o8q0UV2ObLAUd-hIRSeV7Ws17YDLHiADn-5Xvl_wEId51fIPkUcacqO_VxxHkZ0rp8xRTEA-_CZCcvg0y_HuqXBGRXmi"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface-container-low overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="professional portrait of a man looking focused" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACAudhwn4lLL8hk7yseoicMQAhl-2bYyaqM5WuL34j4-fbc5gCvDFn1DIqdK5-yQLRJi9ND13IhC6USyiMUO0UASWxTCmHEPDY19oR4JIJ4slAwW3EOd722TcG4kcXhm9QnzeNq3ssmLbuZ8-LvNd0Jc2IrJKBbNhPSJGYPLJFjq5JQJeajPwKeSmLRLRfcHc0NgCsjAgTfBR9AeLhdvMoEiuHto7XzuzfK6st89mkzZ8fL_KiRwJSV4_pgfIO19QpTXnT47uPa2it"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface-container-low bg-surface-container-highest flex items-center justify-center text-[10px] font-bold">+14</div>
+</div>
+<button class="bg-primary-container text-on-primary-container px-8 py-2 rounded-lg font-bold text-sm tracking-tight active:scale-95 transition-all">Join Forge</button>
+</div>
+</div>
+</div>
+<!-- Community Card 2 (Vertical) -->
+<div class="md:col-span-4 bg-surface-container-low rounded-xl overflow-hidden flex flex-col kinetic-card-glow transition-all duration-300 border border-white/5">
+<div class="relative h-48">
+<img alt="" class="w-full h-full object-cover" data-alt="modern physics laboratory with laser experiments in a dark room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQs2uW0sDlVcYrDMLjBPmuDsOKUE9N_PopNBSAeliKLoRB9m1BQf9931KqD7GyT4NCVXOlx8ujBHRDptbBGSTHp22PCeX2_2nuX5JWP1_Nz0KBmWYZq2wNUYUbI-O0Y4W6Vy_aSlbfOCeA6jmfSTh4-1jp5xDgXaSoSo27f7dGcJNYdmPtBrhUg-EjS1bA4zI3RA87SR4lhClxq3Y9wG7yBMKPwy-YqAMtt7Dt5tZPu8qK2kHD02ab_HywzEVFMe0dEtJGZgi4qNlM"/>
+<div class="absolute top-4 left-4 bg-secondary/90 backdrop-blur text-on-secondary px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Pure Sciences</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="text-xl font-headline font-semibold mb-2">Theoretical Physics Hub</h3>
+<p class="text-on-surface-variant text-sm mb-6 flex-1">Weekly reading sessions covering String Theory, Loop Quantum Gravity, and modern cosmological constants.</p>
+<div class="pt-4 border-t border-white/5 flex items-center justify-between">
+<div class="flex items-center gap-1 text-white/40">
+<span class="material-symbols-outlined text-sm">groups</span>
+<span class="font-label text-xs">842</span>
+</div>
+<button class="text-primary-container font-bold text-sm flex items-center gap-1 group">
+                            JOIN HUB
+                            <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Community Card 3 (Square) -->
+<div class="md:col-span-4 bg-surface-container-low rounded-xl overflow-hidden flex flex-col kinetic-card-glow transition-all duration-300 border border-white/5">
+<div class="p-6 flex flex-col h-full">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary-container">menu_book</span>
+<span class="font-label text-[10px] uppercase tracking-widest text-white/40">General Reading</span>
+</div>
+<h3 class="text-xl font-headline font-semibold mb-3">Modern Stoicism</h3>
+<p class="text-on-surface-variant text-sm mb-6">Analyzing Marcus Aurelius and Seneca through the lens of modern digital productivity and focus.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary-container font-bold text-xs uppercase tracking-tighter">Active Now</span>
+<button class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center hover:bg-primary-container hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Community Card 4 (Medium Horizontal) -->
+<div class="md:col-span-8 bg-surface-container-low rounded-xl overflow-hidden flex flex-col md:flex-row kinetic-card-glow transition-all duration-300 border border-white/5">
+<div class="p-8 flex-1 flex flex-col">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-secondary">psychology</span>
+<span class="font-label text-[10px] uppercase tracking-widest text-white/40">Cognitive Science</span>
+</div>
+<h3 class="text-2xl font-headline font-semibold tracking-tight mb-2">Neural Architecture Lab</h3>
+<p class="text-on-surface-variant text-sm mb-6 max-w-md">Mapping biological neural networks to artificial intelligence models. Cross-disciplinary studies between biology and CS students.</p>
+<div class="flex items-center gap-6 mt-auto">
+<div class="flex items-center gap-1 text-primary-container">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span class="font-label text-xs">2.1K Members</span>
+</div>
+<button class="bg-white/5 hover:bg-white/10 text-white px-6 py-2 rounded-lg font-bold text-sm transition-all">Request Entry</button>
+</div>
+</div>
+<div class="md:w-1/3 bg-surface-container-high flex items-center justify-center p-8">
+<div class="text-center">
+<div class="text-4xl font-bold text-primary-container mb-1 tracking-tighter">98%</div>
+<div class="text-[10px] font-label uppercase tracking-widest text-white/40">Engagement Rate</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Trending Sidebar Mockup / Bottom Section -->
+<section class="mb-32">
+<h4 class="text-xs font-label uppercase tracking-[0.3em] text-white/40 mb-8">Rapid Rising Collectives</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="bg-surface-container p-4 rounded-lg flex items-center gap-4 hover:bg-surface-container-high transition-colors cursor-pointer border-l-2 border-primary-container">
+<div class="w-10 h-10 rounded bg-background flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<div>
+<div class="text-sm font-bold">Fast Fourier Transforms</div>
+<div class="text-[10px] text-white/40 uppercase">12 new members today</div>
+</div>
+</div>
+<div class="bg-surface-container p-4 rounded-lg flex items-center gap-4 hover:bg-surface-container-high transition-colors cursor-pointer border-l-2 border-secondary">
+<div class="w-10 h-10 rounded bg-background flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">biotech</span>
+</div>
+<div>
+<div class="text-sm font-bold">Crispr Ethics Group</div>
+<div class="text-[10px] text-white/40 uppercase">Global discussion live</div>
+</div>
+</div>
+<div class="bg-surface-container p-4 rounded-lg flex items-center gap-4 hover:bg-surface-container-high transition-colors cursor-pointer border-l-2 border-error">
+<div class="w-10 h-10 rounded bg-background flex items-center justify-center text-error">
+<span class="material-symbols-outlined">architecture</span>
+</div>
+<div>
+<div class="text-sm font-bold">Brutalist Structures</div>
+<div class="text-[10px] text-white/40 uppercase">Weekly photo prompt</div>
+</div>
+</div>
+<div class="bg-surface-container p-4 rounded-lg flex items-center gap-4 hover:bg-surface-container-high transition-colors cursor-pointer border-l-2 border-primary-container">
+<div class="w-10 h-10 rounded bg-background flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+</div>
+<div>
+<div class="text-sm font-bold">Robotics 101</div>
+<div class="text-[10px] text-white/40 uppercase">Curated by Kortex AI</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-[#000000]/80 backdrop-blur-xl z-50 shadow-[0px_-24px_48px_rgba(0,0,0,0.8)]">
+<a class="flex flex-col items-center justify-center text-white/40 p-2 hover:text-white/80 transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">architecture</span>
+<span class="font-['Plus_Jakarta_Sans'] font-medium text-[10px] uppercase tracking-[0.05em] mt-1">Forge</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 p-2 hover:text-white/80 transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-['Plus_Jakarta_Sans'] font-medium text-[10px] uppercase tracking-[0.05em] mt-1">Pulse</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#d1fc00] bg-[#d1fc00]/10 rounded-lg p-2 shadow-[0px_0px_12px_rgba(209,252,0,0.3)] active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span class="font-['Plus_Jakarta_Sans'] font-medium text-[10px] uppercase tracking-[0.05em] mt-1">Collective</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 p-2 hover:text-white/80 transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">workspace_premium</span>
+<span class="font-['Plus_Jakarta_Sans'] font-medium text-[10px] uppercase tracking-[0.05em] mt-1">Elite</span>
+</a>
+</nav>
+</body></html>

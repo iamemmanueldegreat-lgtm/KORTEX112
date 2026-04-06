@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#0e0e0e",
+              "on-tertiary-fixed-variant": "#675700",
+              "on-surface-variant": "#adaaaa",
+              "inverse-primary": "#546600",
+              "error-container": "#b92902",
+              "secondary": "#9093ff",
+              "on-error-container": "#ffd2c8",
+              "primary-fixed": "#d1fc00",
+              "on-primary-fixed-variant": "#556800",
+              "on-primary-fixed": "#3c4a00",
+              "on-primary": "#546600",
+              "on-primary-container": "#4c5d00",
+              "on-background": "#ffffff",
+              "surface-bright": "#2c2c2c",
+              "tertiary": "#ffeb9c",
+              "surface-container": "#1a1919",
+              "primary": "#f4ffc6",
+              "primary-dim": "#c7ef00",
+              "tertiary-container": "#fcdc43",
+              "on-surface": "#ffffff",
+              "on-secondary-fixed": "#160bae",
+              "tertiary-fixed": "#fcdc43",
+              "primary-fixed-dim": "#c4ec00",
+              "surface-container-highest": "#262626",
+              "on-tertiary-container": "#5c4e00",
+              "on-secondary-fixed-variant": "#3a3ac8",
+              "tertiary-dim": "#edce35",
+              "surface-variant": "#262626",
+              "outline-variant": "#494847",
+              "on-tertiary-fixed": "#473b00",
+              "on-error": "#450900",
+              "outline": "#777575",
+              "secondary-fixed-dim": "#bdbeff",
+              "inverse-surface": "#fcf8f8",
+              "inverse-on-surface": "#565554",
+              "background": "#0e0e0e",
+              "secondary-container": "#2f2ebe",
+              "secondary-dim": "#6063ee",
+              "surface-tint": "#f4ffc6",
+              "surface-container-high": "#201f1f",
+              "surface": "#0e0e0e",
+              "primary-container": "#d1fc00",
+              "on-secondary-container": "#ccccff",
+              "secondary-fixed": "#cdcdff",
+              "surface-container-low": "#131313",
+              "on-secondary": "#080079",
+              "error": "#ff7351"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-pulse {
+            box-shadow: 0 0 0 0 rgba(209, 252, 0, 0.4);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(209, 252, 0, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(209, 252, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(209, 252, 0, 0); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-[#0e0e0e] shadow-[0_1px_0_0_rgba(255,255,255,0.05)] z-50 flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-white/10">
+<img alt="student profile" class="w-full h-full object-cover" data-alt="close-up portrait of a young professional student with a focused expression, soft studio lighting on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfIKclpJLlvJMhXFJVsiPA9nxByEk5HY8U-dYS5uDAHtRRU3sCkdVLCfUmRnPrS6099zzg-EjFswGlqJMIV3xRzckWdrEvqt0VsWwiko_5nPcns4yQdTSpPe8wnghU6BphZQhsrS2Kdy6SskF456x7SO0v5q5GzZAS-k2kJ_siWpRTdY9y5TD6sGSD8AAL4t1LZJykFLdeWtC6cb5adhAj5ubP1V5U-cA3A0tAwQYCgYrepsXJTjJGaOCZ0nWA8Rh2dlNthnANnZOH"/>
+</div>
+<span class="text-xl font-black italic text-[#d1fc00] tracking-[-0.04em] font-headline uppercase">KORTEX AI</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-white/70 hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+</button>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-6 py-12">
+<!-- Hero Header Asymmetry -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-8">
+<p class="text-secondary font-label text-sm uppercase tracking-widest mb-4">Core Engineering Module</p>
+<h1 class="text-5xl md:text-7xl font-bold tracking-tighter leading-tight font-headline mb-8">
+                    CSC 201: <br/>
+<span class="text-primary-container">Data Structures</span>
+</h1>
+<!-- Progress Orb Layout -->
+<div class="bg-surface-container-low p-8 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8">
+<span class="text-6xl font-black text-white/5 font-headline">68%</span>
+</div>
+<div class="relative z-10">
+<h3 class="text-white/50 font-label text-xs uppercase tracking-widest mb-6">Current Mastery</h3>
+<div class="flex items-end gap-4 mb-2">
+<span class="text-4xl font-bold text-on-surface">68</span>
+<span class="text-primary-container font-medium mb-1">PERCENT COMPLETE</span>
+</div>
+<!-- Glow Trace Progress Bar -->
+<div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[68%] shadow-[0_0_12px_rgba(209,252,0,0.6)]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Stats/Context -->
+<div class="md:col-span-4 space-y-6">
+<div class="bg-surface-container-highest/30 backdrop-blur-xl p-6 rounded-xl border-l-2 border-secondary">
+<span class="material-symbols-outlined text-secondary mb-3" data-icon="insights">insights</span>
+<h4 class="text-white font-semibold mb-1">Growth Index</h4>
+<p class="text-on-surface-variant text-sm">You are outperforming 84% of peers in the Graphs module.</p>
+</div>
+<div class="bg-surface-container p-6 rounded-xl">
+<h4 class="text-white/40 font-label text-[10px] uppercase tracking-widest mb-4">Module Details</h4>
+<ul class="space-y-4">
+<li class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Total Duration</span>
+<span class="text-white">14.5 Hours</span>
+</li>
+<li class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Complexity</span>
+<span class="text-white">Advanced</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Chapter Grid (Bento Style) -->
+<section class="mt-24">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-3xl font-bold tracking-tight font-headline">Curriculum</h2>
+<p class="text-on-surface-variant mt-2">Master the fundamentals of algorithmic efficiency.</p>
+</div>
+<div class="hidden md:block h-[1px] flex-grow mx-12 bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Chapter 1 -->
+<div class="bg-surface-container-low group hover:bg-surface-container transition-all duration-300 rounded-xl p-8 border-l-4 border-primary-container/30 hover:border-primary-container">
+<div class="flex justify-between items-start mb-12">
+<span class="text-on-surface-variant font-black text-2xl font-headline opacity-20">01</span>
+<span class="material-symbols-outlined text-primary-container" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Tree Traversal</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Recursive and iterative approaches to DFS and BFS across complex nodes.</p>
+</div>
+<!-- Chapter 2 -->
+<div class="bg-surface-container hover:bg-surface-container-high transition-all duration-300 rounded-xl p-8 border-l-4 border-secondary shadow-2xl relative overflow-hidden">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-secondary/5 rounded-full blur-2xl"></div>
+<div class="flex justify-between items-start mb-12">
+<span class="text-on-surface-variant font-black text-2xl font-headline opacity-20">02</span>
+<div class="px-2 py-1 bg-secondary/20 text-secondary text-[10px] font-bold tracking-tighter uppercase rounded">ACTIVE</div>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Graphs</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Understanding adjacency matrices, lists, and Dijkstra's shortest path algorithm.</p>
+</div>
+<!-- Chapter 3 -->
+<div class="bg-surface-container-low group hover:bg-surface-container transition-all duration-300 rounded-xl p-8 border-l-4 border-white/5 hover:border-white/20 opacity-60">
+<div class="flex justify-between items-start mb-12">
+<span class="text-on-surface-variant font-black text-2xl font-headline opacity-20">03</span>
+<span class="material-symbols-outlined text-white/20" data-icon="lock">lock</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Hash Tables</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Collision resolution strategies and Big O analysis of mapping functions.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-28 right-8 z-50">
+<button class="glow-pulse bg-primary-container text-on-primary-container px-8 py-4 rounded-full font-bold font-headline flex items-center gap-3 shadow-2xl active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+            RESUME LEARNING
+        </button>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-[#000000]/80 backdrop-blur-xl border-t border-white/5 flex justify-around items-center px-4 pb-6 pt-3 shadow-[0_-8px_24px_rgba(0,0,0,0.5)]">
+<div class="flex flex-col items-center justify-center text-[#d1fc00] drop-shadow-[0_0_8px_rgba(209,252,0,0.4)] active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="architecture">architecture</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1">Forge</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/40 hover:text-white transition-colors active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="insights">insights</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1">Pulse</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/40 hover:text-white transition-colors active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="show_chart">show_chart</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1">Growth</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/40 hover:text-white transition-colors active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="workspace_premium">workspace_premium</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1">Elite</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Upload Portal | Kinetic Precision</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#3a3ac8",
+              "surface-container-high": "#201f1f",
+              "surface-bright": "#2c2c2c",
+              "surface-variant": "#262626",
+              "on-primary-fixed-variant": "#556800",
+              "tertiary": "#ffeb9c",
+              "secondary-container": "#2f2ebe",
+              "on-tertiary": "#665600",
+              "secondary-fixed-dim": "#bdbeff",
+              "on-surface-variant": "#adaaaa",
+              "on-error": "#450900",
+              "on-primary-container": "#4c5d00",
+              "surface": "#0e0e0e",
+              "error": "#ff7351",
+              "surface-container-lowest": "#000000",
+              "on-error-container": "#ffd2c8",
+              "surface-container-highest": "#262626",
+              "tertiary-fixed-dim": "#edce35",
+              "surface-dim": "#0e0e0e",
+              "primary-container": "#d1fc00",
+              "on-tertiary-container": "#5c4e00",
+              "secondary-fixed": "#cdcdff",
+              "on-primary-fixed": "#3c4a00",
+              "secondary": "#9093ff",
+              "primary-fixed-dim": "#c4ec00",
+              "on-tertiary-fixed": "#473b00",
+              "error-container": "#b92902",
+              "error-dim": "#d53d18",
+              "tertiary-fixed": "#fcdc43",
+              "on-surface": "#ffffff",
+              "outline": "#777575",
+              "secondary-dim": "#6063ee",
+              "surface-container-low": "#131313",
+              "tertiary-dim": "#edce35",
+              "primary-dim": "#c7ef00",
+              "background": "#0e0e0e",
+              "inverse-surface": "#fcf8f8",
+              "tertiary-container": "#fcdc43",
+              "primary-fixed": "#d1fc00",
+              "primary": "#f4ffc6",
+              "surface-tint": "#f4ffc6",
+              "on-secondary-fixed": "#160bae",
+              "surface-container": "#1a1919",
+              "on-secondary": "#080079",
+              "inverse-primary": "#546600",
+              "on-primary": "#546600",
+              "outline-variant": "#494847",
+              "inverse-on-surface": "#565554",
+              "on-tertiary-fixed-variant": "#675700",
+              "on-background": "#ffffff",
+              "on-secondary-container": "#ccccff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0e0e0e; color: #ffffff; }
+      .glass-card { backdrop-filter: blur(20px); background: rgba(26, 25, 25, 0.4); }
+      .glow-trace { filter: drop-shadow(0 0 4px rgba(209, 252, 0, 0.4)); }
+      .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-[#0e0e0e] flex justify-between items-center w-full px-6 py-4 fixed top-0 z-50">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="Admin" class="w-full h-full object-cover" data-alt="Close up portrait of a professional administrator in a high-tech office environment, cool blue and lime lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPFHKwTYus3oOtWS2nuA2y1bpt6GzXWAKJw7WwAgZdBiyYb3LpjRB5Dp27zgZppncBtf3XAl7tweHVFi-9sxF7Dm7r7Mz2yvwTGaEh_VClPfN_q8TJ_GRLPEu7DHqSvHmcxXwHWIYg02qgc8rq4SAawninmXv6Wx5TWKNHOxZix2MhaoGW12ljQVC1AGCvZHWoLNl5bLZ3dHHwvtiGeQM40HQVFpPFSjo52M0NDy50THzAMbNT6_9gIsvzXkAhil_-unPxiPgEjhg-"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] text-2xl font-semibold tracking-tight text-[#d1fc00]">Admin Console</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8">
+<a class="text-[#d1fc00] font-bold transition-colors duration-200" href="#">Overview</a>
+<a class="text-gray-500 hover:bg-[#1a1919] transition-colors duration-200 px-3 py-1 rounded" href="#">Uploads</a>
+<a class="text-gray-500 hover:bg-[#1a1919] transition-colors duration-200 px-3 py-1 rounded" href="#">Students</a>
+</nav>
+<button class="material-symbols-outlined text-[#d1fc00] active:scale-95 transition-transform" data-icon="monitoring">monitoring</button>
+</div>
+</header>
+<main class="flex-grow pt-24 pb-32 px-6 max-w-7xl mx-auto w-full">
+<!-- Dashboard Header -->
+<div class="mb-12">
+<p class="text-secondary font-label text-sm uppercase tracking-widest mb-2">Workspace / Materials</p>
+<h2 class="text-5xl font-extrabold tracking-tighter mb-4">Content Ingestion</h2>
+<div class="h-1 w-24 bg-primary-container rounded-full glow-trace"></div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Upload Area (Large Span) -->
+<div class="lg:col-span-8 space-y-6">
+<!-- PDF Drag & Drop -->
+<section class="bg-surface-container border-2 border-dashed border-outline-variant/30 rounded-xl p-12 flex flex-col items-center justify-center text-center group hover:border-primary-container/50 transition-all duration-500 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="w-20 h-20 bg-surface-container-highest rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-primary-container text-4xl" data-icon="cloud_upload">cloud_upload</span>
+</div>
+<h3 class="text-2xl font-bold mb-2">Deploy Course Syllabi</h3>
+<p class="text-on-surface-variant mb-8 max-w-md">Drop your PDF documents here to initiate automated curriculum extraction and vectorization.</p>
+<div class="flex gap-4">
+<button class="bg-primary-container text-on-primary-container px-8 py-3 rounded font-bold hover:shadow-[0_0_20px_rgba(209,252,0,0.4)] transition-all active:scale-95">
+                            Select File
+                        </button>
+</div>
+</section>
+<!-- Text Snippet Input -->
+<section class="bg-surface-container rounded-xl p-8">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="edit_note">edit_note</span>
+                            Text Snippet Engine
+                        </h3>
+<span class="text-xs font-label text-on-surface-variant uppercase tracking-tighter">Markdown Supported</span>
+</div>
+<textarea class="w-full h-40 bg-surface-container-highest border-none rounded-lg p-4 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-secondary/50 transition-all resize-none mb-6" placeholder="Paste lecture notes, quick summaries, or tactical updates here..."></textarea>
+<div class="flex justify-end">
+<button class="bg-secondary text-white px-6 py-2.5 rounded flex items-center gap-2 font-semibold hover:bg-on-secondary-fixed-variant transition-colors active:scale-95">
+<span class="material-symbols-outlined text-sm" data-icon="bolt" style="font-variation-settings: 'FILL' 1;">bolt</span>
+                            Process with AI
+                        </button>
+</div>
+</section>
+</div>
+<!-- Drafts & Pending (Sidebar Span) -->
+<div class="lg:col-span-4">
+<section class="bg-surface-container-low rounded-xl p-6 h-full border-l border-outline-variant/10">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-lg font-bold">Queue Pipeline</h3>
+<span class="bg-surface-container-highest text-primary-container text-[10px] px-2 py-1 rounded font-bold uppercase tracking-widest">4 Active</span>
+</div>
+<div class="space-y-4">
+<!-- Queue Item 1 -->
+<div class="bg-surface-container rounded-lg p-4 group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="description">description</span>
+<div>
+<p class="text-sm font-semibold truncate w-32">CS101_Syllabus.pdf</p>
+<p class="text-[10px] text-on-surface-variant">1.2 MB • 2m ago</p>
+</div>
+</div>
+<span class="bg-primary-container/10 text-primary-container text-[10px] px-2 py-0.5 rounded font-bold flex items-center gap-1">
+<span class="w-1 h-1 bg-primary-container rounded-full animate-pulse"></span>
+                                    AI Processing
+                                </span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full w-[65%] glow-trace"></div>
+</div>
+</div>
+<!-- Queue Item 2 -->
+<div class="bg-surface-container rounded-lg p-4 group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notes">notes</span>
+<div>
+<p class="text-sm font-semibold truncate w-32">Lecture_Notes_W3.txt</p>
+<p class="text-[10px] text-on-surface-variant">14 KB • 15m ago</p>
+</div>
+</div>
+<span class="bg-outline-variant/20 text-on-surface-variant text-[10px] px-2 py-0.5 rounded font-bold uppercase tracking-tighter">Draft</span>
+</div>
+</div>
+<!-- Queue Item 3 -->
+<div class="bg-surface-container rounded-lg p-4 group hover:bg-surface-container-high transition-colors cursor-pointer border-l-2 border-secondary">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="auto_awesome">auto_awesome</span>
+<div>
+<p class="text-sm font-semibold truncate w-32">Quantum_Physics_Core</p>
+<p class="text-[10px] text-on-surface-variant">Vectorized • 1h ago</p>
+</div>
+</div>
+<span class="text-secondary text-[10px] px-2 py-0.5 rounded font-bold flex items-center gap-1">
+                                    Completed
+                                </span>
+</div>
+</div>
+<!-- Queue Item 4 -->
+<div class="bg-surface-container rounded-lg p-4 group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="description">description</span>
+<div>
+<p class="text-sm font-semibold truncate w-32">Final_Exam_Prep.pdf</p>
+<p class="text-[10px] text-on-surface-variant">4.8 MB • 3h ago</p>
+</div>
+</div>
+<span class="bg-outline-variant/20 text-on-surface-variant text-[10px] px-2 py-0.5 rounded font-bold uppercase tracking-tighter">Draft</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 border border-outline-variant/20 py-3 rounded-lg text-xs font-label uppercase tracking-widest text-on-surface-variant hover:text-white hover:border-white/40 transition-all">
+                        View Complete History
+                    </button>
+</section>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#000000]/80 backdrop-blur-xl shadow-[0px_-12px_24px_rgba(0,0,0,0.5)] border-t border-[#262626]/15">
+<a class="flex flex-col items-center justify-center text-gray-400 px-3 py-1 hover:text-[#d1fc00] transition-all duration-300 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium uppercase tracking-[0.05em] mt-1">Overview</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#d1fc00] text-[#000000] rounded-lg px-3 py-1 shadow-[0_0_12px_rgba(209,252,0,0.3)] active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="cloud_upload">cloud_upload</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium uppercase tracking-[0.05em] mt-1">Uploads</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 px-3 py-1 hover:text-[#d1fc00] transition-all duration-300 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium uppercase tracking-[0.05em] mt-1">Students</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 px-3 py-1 hover:text-[#d1fc00] transition-all duration-300 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium uppercase tracking-[0.05em] mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

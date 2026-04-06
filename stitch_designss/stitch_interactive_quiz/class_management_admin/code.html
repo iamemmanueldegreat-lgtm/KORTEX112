@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Console - Class Rep Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary-fixed-variant": "#3a3ac8",
+                        "surface-container-high": "#201f1f",
+                        "surface-bright": "#2c2c2c",
+                        "surface-variant": "#262626",
+                        "on-primary-fixed-variant": "#556800",
+                        "tertiary": "#ffeb9c",
+                        "secondary-container": "#2f2ebe",
+                        "on-tertiary": "#665600",
+                        "secondary-fixed-dim": "#bdbeff",
+                        "on-surface-variant": "#adaaaa",
+                        "on-error": "#450900",
+                        "on-primary-container": "#4c5d00",
+                        "surface": "#0e0e0e",
+                        "error": "#ff7351",
+                        "surface-container-lowest": "#000000",
+                        "on-error-container": "#ffd2c8",
+                        "surface-container-highest": "#262626",
+                        "tertiary-fixed-dim": "#edce35",
+                        "surface-dim": "#0e0e0e",
+                        "primary-container": "#d1fc00",
+                        "on-tertiary-container": "#5c4e00",
+                        "secondary-fixed": "#cdcdff",
+                        "on-primary-fixed": "#3c4a00",
+                        "secondary": "#9093ff",
+                        "primary-fixed-dim": "#c4ec00",
+                        "on-tertiary-fixed": "#473b00",
+                        "error-container": "#b92902",
+                        "error-dim": "#d53d18",
+                        "tertiary-fixed": "#fcdc43",
+                        "on-surface": "#ffffff",
+                        "outline": "#777575",
+                        "secondary-dim": "#6063ee",
+                        "surface-container-low": "#131313",
+                        "tertiary-dim": "#edce35",
+                        "primary-dim": "#c7ef00",
+                        "background": "#0e0e0e",
+                        "inverse-surface": "#fcf8f8",
+                        "tertiary-container": "#fcdc43",
+                        "primary-fixed": "#d1fc00",
+                        "primary": "#f4ffc6",
+                        "surface-tint": "#f4ffc6",
+                        "on-secondary-fixed": "#160bae",
+                        "surface-container": "#1a1919",
+                        "on-secondary": "#080079",
+                        "inverse-primary": "#546600",
+                        "on-primary": "#546600",
+                        "outline-variant": "#494847",
+                        "inverse-on-surface": "#565554",
+                        "on-tertiary-fixed-variant": "#675700",
+                        "on-background": "#ffffff",
+                        "on-secondary-container": "#ccccff"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0e0e0e; color: #ffffff; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glow-trace { filter: blur(2px); }
+        .glass-panel { backdrop-filter: blur(20px); background: rgba(26, 25, 25, 0.4); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#0e0e0e] flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant/20">
+<img alt="Admin" data-alt="Close up professional portrait of a young male administrator in tech-wear, moody cinematic lighting, deep obsidian background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr55jcsJCbRems1roIt2wFzSXf-Q-c1KXvvjVXtxm1i-P8nHT7mooIwQCjn7S5v-Eqkfk_txNM4l-f_HmGIHEnvOoskOnC00xZxvldFF3MZk-w_P-JOOIVDz-n0KDUN68vGubOGgSApda0sTJpNe6-7DPMdmEORWmvtbNsIvMgCY5BKIvFFS3J__4X71rtgPt_wHxSyAD6LOE8-1EsspFqC07XYIhuq_MaozrPfDHVaZle1uSN9NxOy7VfScf_leqxWGjFkl_zL0CN"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] text-2xl font-semibold tracking-tight text-[#d1fc00]">Admin Console</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-gray-500 hover:bg-[#1a1919] transition-colors duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto space-y-12">
+<!-- Hero Action & Stats Overview -->
+<section class="flex flex-col md:flex-row justify-between items-start md:items-end gap-8">
+<div class="space-y-2">
+<p class="text-secondary font-medium tracking-[0.05em] uppercase text-xs">Performance Overview</p>
+<h2 class="text-5xl md:text-7xl font-bold tracking-tighter leading-none">KINETIC<br/><span class="text-primary-container">FLOW</span></h2>
+</div>
+<button class="group flex items-center gap-3 bg-primary-container text-on-primary-container px-6 py-4 rounded-xl font-bold transition-all duration-300 active:scale-95 shadow-[0_0_20px_rgba(209,252,0,0.2)] hover:shadow-[0_0_30px_rgba(209,252,0,0.4)]">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                Register New Class
+            </button>
+</section>
+<!-- Managed Classes Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Class Card: MTH 101 -->
+<div class="md:col-span-2 group relative overflow-hidden bg-surface-container rounded-xl p-8 transition-all duration-500 hover:bg-surface-container-high border-l-4 border-primary-container">
+<div class="flex justify-between items-start mb-12">
+<div>
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-primary-container text-[10px] font-bold uppercase tracking-widest">Active Core</span>
+<h3 class="text-4xl font-extrabold mt-4 tracking-tight">MTH 101</h3>
+<p class="text-on-surface-variant text-sm">General Mathematics I</p>
+</div>
+<div class="text-right">
+<p class="text-3xl font-bold text-primary-container">124</p>
+<p class="text-[10px] text-gray-500 uppercase font-medium">Students Enrolled</p>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex justify-between items-center text-xs uppercase tracking-tighter font-semibold">
+<span>Syllabus Completion</span>
+<span class="text-primary-container">68%</span>
+</div>
+<div class="h-[2px] w-full bg-surface-container-highest overflow-hidden rounded-full">
+<div class="h-full bg-primary-container w-[68%] shadow-[0_0_8px_#d1fc00]"></div>
+</div>
+<div class="flex gap-4">
+<div class="flex flex-col">
+<span class="text-xl font-bold">12</span>
+<span class="text-[10px] text-gray-500 uppercase">Materials</span>
+</div>
+<div class="w-[1px] h-8 bg-outline-variant/20"></div>
+<div class="flex flex-col">
+<span class="text-xl font-bold">450+</span>
+<span class="text-[10px] text-gray-500 uppercase">AI Queries</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Class Card: CSC 201 -->
+<div class="bg-surface-container rounded-xl p-8 flex flex-col justify-between hover:bg-surface-container-high transition-colors border-l-4 border-secondary">
+<div>
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary text-[10px] font-bold uppercase tracking-widest">Engineering</span>
+<h3 class="text-3xl font-bold mt-4 tracking-tight text-on-surface">CSC 201</h3>
+<p class="text-on-surface-variant text-sm">Data Structures</p>
+</div>
+<div class="mt-8 space-y-4">
+<div class="flex justify-between items-end">
+<span class="text-xs text-gray-500 font-medium">Active Students</span>
+<span class="text-xl font-bold text-secondary">86</span>
+</div>
+<div class="flex justify-between items-end">
+<span class="text-xs text-gray-500 font-medium">Resources</span>
+<span class="text-xl font-bold text-on-surface">08</span>
+</div>
+</div>
+</div>
+</section>
+<!-- AI Engagement Feed & Global Metrics -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- AI Engagement Feed -->
+<div class="lg:col-span-8 bg-surface-container rounded-xl overflow-hidden">
+<div class="px-8 py-6 border-b border-outline-variant/10 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="font-bold text-lg uppercase tracking-tight">AI Engagement Feed</h3>
+</div>
+<span class="flex h-2 w-2 rounded-full bg-primary-container animate-pulse"></span>
+</div>
+<div class="p-4 space-y-2">
+<!-- Feed Item 1 -->
+<div class="p-4 rounded-lg bg-surface-container-low flex items-start gap-4 hover:bg-surface-container-highest transition-colors">
+<div class="w-8 h-8 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="person">person</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-medium"><span class="text-primary-container font-bold">Chidera</span> asked AI: <span class="text-on-surface italic">"Explain Fourier Transform using a coffee analogy"</span></p>
+<span class="text-[10px] text-gray-500 mt-1 block uppercase">MTH 101 • 2m ago</span>
+</div>
+</div>
+<!-- Feed Item 2 -->
+<div class="p-4 rounded-lg bg-surface-container-low flex items-start gap-4 hover:bg-surface-container-highest transition-colors">
+<div class="w-8 h-8 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="person">person</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-medium"><span class="text-primary-container font-bold">Marcus</span> asked AI: <span class="text-on-surface italic">"Difference between B-Trees and Binary Search Trees?"</span></p>
+<span class="text-[10px] text-gray-500 mt-1 block uppercase">CSC 201 • 15m ago</span>
+</div>
+</div>
+<!-- Feed Item 3 -->
+<div class="p-4 rounded-lg bg-surface-container-low flex items-start gap-4 hover:bg-surface-container-highest transition-colors">
+<div class="w-8 h-8 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="person">person</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-medium"><span class="text-primary-container font-bold">Sarah</span> summarized: <span class="text-on-surface italic">"Week 4 Lecture Notes: Linear Algebra basics"</span></p>
+<span class="text-[10px] text-gray-500 mt-1 block uppercase">MTH 101 • 1h ago</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Kinetic Metrics Sidebar -->
+<div class="lg:col-span-4 space-y-6">
+<div class="bg-surface-container rounded-xl p-8 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/5 rounded-full -mr-16 -mt-16 blur-3xl group-hover:bg-primary-container/10 transition-colors"></div>
+<h4 class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-500 mb-6">Engagement Velocity</h4>
+<div class="flex items-baseline gap-2">
+<span class="text-6xl font-black tracking-tighter">8.4</span>
+<span class="text-primary-container font-bold">pts</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-2">12% increase from previous week</p>
+<div class="mt-8 flex gap-1 items-end h-16">
+<div class="w-full bg-surface-container-highest rounded-t-sm h-[40%]"></div>
+<div class="w-full bg-surface-container-highest rounded-t-sm h-[60%]"></div>
+<div class="w-full bg-surface-container-highest rounded-t-sm h-[45%]"></div>
+<div class="w-full bg-surface-container-highest rounded-t-sm h-[80%]"></div>
+<div class="w-full bg-primary-container rounded-t-sm h-[100%] shadow-[0_0_10px_rgba(209,252,0,0.3)]"></div>
+<div class="w-full bg-surface-container-highest rounded-t-sm h-[70%]"></div>
+</div>
+</div>
+<div class="bg-secondary-container/10 border border-secondary/20 rounded-xl p-6">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="bolt">bolt</span>
+<h4 class="font-bold text-sm uppercase tracking-wider">Quick Insight</h4>
+</div>
+<p class="text-sm leading-relaxed text-secondary-fixed">MTH 101 students are struggling with <span class="font-bold underline decoration-secondary">integration by parts</span>. Consider uploading supplementary AI-generated quiz.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#000000]/80 backdrop-blur-xl shadow-[0px_-12px_24px_rgba(0,0,0,0.5)] border-t border-[#262626]/15">
+<a class="flex flex-col items-center justify-center bg-[#d1fc00] text-[#000000] rounded-lg px-3 py-1 shadow-[0_0_12px_rgba(209,252,0,0.3)] active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium uppercase tracking-[0.05em] mt-1">Overview</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 px-3 py-1 hover:text-[#d1fc00] transition-all duration-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="cloud_upload">cloud_upload</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium uppercase tracking-[0.05em] mt-1">Uploads</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 px-3 py-1 hover:text-[#d1fc00] transition-all duration-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium uppercase tracking-[0.05em] mt-1">Students</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 px-3 py-1 hover:text-[#d1fc00] transition-all duration-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium uppercase tracking-[0.05em] mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

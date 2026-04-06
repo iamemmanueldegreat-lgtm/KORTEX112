@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kortex AI | Student Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500&amp;family=Space_Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#0a0a0a",
+              "secondary-fixed": "#e2e2e2",
+              "tertiary-fixed": "#f0f0f0",
+              "primary-fixed-dim": "#D4FF00",
+              "error": "#ffb4ab",
+              "on-secondary": "#000000",
+              "surface-container-highest": "#1a1a1a",
+              "on-secondary-fixed-variant": "#222222",
+              "on-tertiary-container": "#ffffff",
+              "primary": "#D4FF00",
+              "surface-container": "#0e0e0e",
+              "surface-container-high": "#121212",
+              "surface-tint": "#D4FF00",
+              "on-surface": "#ffffff",
+              "surface": "#050505",
+              "on-secondary-fixed": "#000000",
+              "primary-container": "#D4FF00",
+              "on-secondary-container": "#ffffff",
+              "tertiary-container": "#222222",
+              "on-primary-container": "#000000",
+              "on-background": "#ffffff",
+              "secondary-fixed-dim": "#cccccc",
+              "surface-bright": "#1c1c1c",
+              "on-primary-fixed": "#000000",
+              "on-primary-fixed-variant": "#1a3300",
+              "on-primary": "#000000",
+              "outline": "#444444",
+              "background": "#050505",
+              "secondary-container": "#1a1a1a",
+              "inverse-surface": "#ffffff",
+              "inverse-on-surface": "#050505",
+              "tertiary": "#ffffff",
+              "inverse-primary": "#4c5c00",
+              "error-container": "#93000a",
+              "surface-dim": "#050505",
+              "on-tertiary-fixed-variant": "#333333",
+              "on-surface-variant": "#aaaaaa",
+              "on-error": "#690005",
+              "primary-fixed": "#eaff80",
+              "surface-container-lowest": "#020202",
+              "secondary": "#ffffff",
+              "on-tertiary": "#000000",
+              "tertiary-fixed-dim": "#eeeeee",
+              "outline-variant": "#222222",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#121212",
+              "on-tertiary-fixed": "#000000"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.5rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #050505; color: #ffffff; font-family: 'Inter', sans-serif; }
+        .glass-header { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-xl border-b border-[#6366F1]/10 shadow-[0px_24px_48px_rgba(0,0,0,0.8)]">
+<div class="flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-[#D4FF00]/20">
+<img alt="Student Profile Photo" class="w-full h-full object-cover" data-alt="Close up portrait of a young African student smiling confidently with soft indoor lighting and academic background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUX0tUtR62lXMoUeE8RLu3s0CkEbeXo6Y5ySas8XZLpOIfX2bhHWai0nK51E2KU7gOZvxCXTqy_Ve7rTX0jDiXm4vFeBt4vx0FHjIwiEbW4Pd-UCvNozcmG-bn-vtPEUFe5MfZ3W2okpLUWOo2oTocOrxr6dBPSEaJrXcHQWRRuceDSz6EZ1NW2_LYSdnJXCJfkX-TKhk-r_iKWtOOVXH_kxCEgRRWEkeVSRt_bzrAnOcYM5naYjBlFsanTA5LM_qgkTGqBVnTW7K3"/>
+</div>
+<span class="text-2xl font-black text-[#D4FF00] tracking-tighter uppercase">KORTEX</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-xl bg-surface-container-high text-gray-400 hover:text-[#D4FF00] transition-colors duration-300 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="mt-20 px-6 space-y-8">
+<!-- User Greeting & Streak -->
+<section class="flex justify-between items-end">
+<div class="space-y-1">
+<p class="font-label text-[10px] uppercase font-medium tracking-[0.2em] text-on-surface-variant">Welcome back</p>
+<h1 class="font-headline font-extrabold text-3xl text-on-surface tracking-tight">Good morning, Emeka!</h1>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-center gap-1 bg-surface-container-highest px-3 py-1.5 rounded-lg border border-outline-variant/50">
+<span class="material-symbols-outlined text-[#D4FF00] text-sm" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-label text-[10px] font-bold tracking-widest text-on-surface">7 DAY STREAK</span>
+</div>
+</div>
+</section>
+<!-- Focus Area: Continue Learning -->
+<section>
+<div class="relative overflow-hidden rounded-lg bg-[#0e0e0e] p-6 shadow-2xl border border-white/5">
+<!-- Abstract Glow -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-[#D4FF00]/10 blur-[60px] rounded-full"></div>
+<div class="relative z-10 space-y-6">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<span class="font-label text-[10px] uppercase tracking-widest text-[#D4FF00] bg-[#D4FF00]/10 px-2 py-0.5 rounded">Active Course</span>
+<h2 class="font-headline font-bold text-xl leading-tight text-on-surface mt-2">CSC 201: Data Structures</h2>
+</div>
+<span class="material-symbols-outlined text-[#D4FF00]" data-icon="auto_stories">auto_stories</span>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-label">
+<span class="text-on-surface-variant">Chapter 4: Tree Traversal</span>
+<span class="text-[#D4FF00] font-bold">68%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-[#D4FF00] rounded-full" style="width: 68%"></div>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-4 bg-[#D4FF00] text-black rounded-lg font-headline font-black uppercase tracking-tighter transition-all active:scale-95 shadow-[0px_8px_24px_-12px_rgba(212,255,0,0.5)]">
+<span class="material-symbols-outlined text-lg" data-icon="bolt" style="font-variation-settings: 'FILL' 1;">bolt</span>
+                    Ask AI Tutor
+                </button>
+</div>
+</div>
+</section>
+<!-- Study Stats -->
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-5 rounded-lg border border-white/5 space-y-3">
+<span class="material-symbols-outlined text-[#D4FF00]" data-icon="schedule">schedule</span>
+<div>
+<p class="font-headline font-extrabold text-2xl tracking-tighter">142</p>
+<p class="font-label text-[10px] uppercase tracking-wider text-on-surface-variant">Minutes Today</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-5 rounded-lg border border-white/5 space-y-3">
+<span class="material-symbols-outlined text-[#D4FF00]" data-icon="quiz">quiz</span>
+<div>
+<p class="font-headline font-extrabold text-2xl tracking-tighter">24</p>
+<p class="font-label text-[10px] uppercase tracking-wider text-on-surface-variant">Questions Answered</p>
+</div>
+</div>
+</section>
+<!-- Recommendations -->
+<section class="space-y-4">
+<div class="flex justify-between items-center">
+<h3 class="font-headline font-bold text-lg tracking-tight">Recommended for You</h3>
+<button class="text-[10px] font-label font-bold uppercase tracking-widest text-[#D4FF00]">View All</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Card 1 -->
+<div class="col-span-1 bg-surface-container-high p-4 rounded-lg flex flex-col justify-between h-40 border border-white/5 hover:border-[#D4FF00]/30 transition-all group">
+<div class="w-8 h-8 rounded-lg bg-[#D4FF00]/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[#D4FF00] text-sm" data-icon="psychology">psychology</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm text-on-surface leading-snug group-hover:text-[#D4FF00] transition-colors">Big O Notation Basics</h4>
+<p class="font-body text-[10px] text-on-surface-variant mt-1">12 min read</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="col-span-1 bg-surface-container-high p-4 rounded-lg flex flex-col justify-between h-40 border border-white/5 hover:border-[#D4FF00]/30 transition-all group">
+<div class="w-8 h-8 rounded-lg bg-[#D4FF00]/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[#D4FF00] text-sm" data-icon="account_tree">account_tree</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm text-on-surface leading-snug group-hover:text-[#D4FF00] transition-colors">Mastering Linked Lists</h4>
+<p class="font-body text-[10px] text-on-surface-variant mt-1">8 min quiz</p>
+</div>
+</div>
+<!-- Card 3 (Wide) -->
+<div class="col-span-2 bg-surface-container-high p-4 rounded-lg flex items-center gap-4 border border-white/5 hover:border-[#D4FF00]/30 transition-all">
+<div class="w-16 h-16 rounded-lg overflow-hidden flex-shrink-0 border border-white/10">
+<img alt="AI Visualization" class="w-full h-full object-cover" data-alt="Abstract 3D rendering of glowing blue neural network structures and floating mathematical equations on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhdjmMoJUR3r0r9tcfv32zsukvJnkrIOZmDOjm6W7G55zbqDtLULwi5r-pScm6shylIF294o-7QW_BsJ3SMg6VGybzapXMnvceXludOIg5N8uURUfTARLxxg37uXFKCxaoWN0nBaMgE7TRRjoLFpakBNzKI_Nj0BfiYFj4RRgG3vu__Sj5AHVxacnSbw3RYHutuxmEotrMrvZnrny7Ib8AJUxAnoxYB-EovaX095H63MOEOZA4VX1BscJrngFFEhnxXbdtkn9G38Jv"/>
+</div>
+<div class="flex-1 space-y-1">
+<h4 class="font-headline font-bold text-sm text-on-surface">Advanced Recursion AI Lab</h4>
+<p class="font-body text-[10px] text-on-surface-variant">Personalized challenge based on your last session.</p>
+<div class="flex gap-2 pt-1">
+<span class="px-2 py-0.5 rounded-md bg-[#D4FF00]/20 text-[8px] font-bold text-[#D4FF00] uppercase tracking-widest">ALGORITHMS</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-highest text-[8px] font-bold text-on-surface-variant uppercase tracking-widest">HARD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[#D4FF00] text-xl" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-4 bg-[#0e0e0e]/90 backdrop-blur-2xl z-50 rounded-t-xl shadow-[0px_-10px_30px_rgba(0,0,0,0.5)]">
+<!-- Home Active -->
+<a class="flex flex-col items-center justify-center text-[#D4FF00] bg-[#D4FF00]/10 rounded-xl px-4 py-1 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="terminal" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1">Forge</span>
+</a>
+<!-- Courses Inactive -->
+<a class="flex flex-col items-center justify-center text-gray-500 opacity-60 hover:opacity-100 hover:text-[#D4FF00] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="insights">insights</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1">Pulse</span>
+</a>
+<!-- AI Tutor Inactive -->
+<a class="flex flex-col items-center justify-center text-gray-500 opacity-60 hover:opacity-100 hover:text-[#D4FF00] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1">Growth</span>
+</a>
+<!-- Profile Inactive -->
+<a class="flex flex-col items-center justify-center text-gray-500 opacity-60 hover:opacity-100 hover:text-[#D4FF00] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="workspace_premium">workspace_premium</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1">Elite</span>
+</a>
+</nav>
+</body></html>

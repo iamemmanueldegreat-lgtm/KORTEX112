@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Collective Community Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#675700",
+                    "tertiary": "#ffeb9c",
+                    "on-tertiary-fixed": "#473b00",
+                    "on-background": "#ffffff",
+                    "primary-fixed": "#d1fc00",
+                    "surface-container-low": "#131313",
+                    "on-secondary-fixed-variant": "#3a3ac8",
+                    "on-secondary-fixed": "#160bae",
+                    "secondary-container": "#2f2ebe",
+                    "tertiary-fixed-dim": "#edce35",
+                    "outline": "#777575",
+                    "surface-container-high": "#201f1f",
+                    "on-primary-fixed": "#3c4a00",
+                    "error-dim": "#d53d18",
+                    "surface-dim": "#0e0e0e",
+                    "on-tertiary": "#665600",
+                    "secondary": "#9093ff",
+                    "error": "#ff7351",
+                    "on-surface-variant": "#adaaaa",
+                    "on-primary-fixed-variant": "#556800",
+                    "outline-variant": "#494847",
+                    "inverse-surface": "#fcf8f8",
+                    "surface-tint": "#f4ffc6",
+                    "secondary-fixed": "#cdcdff",
+                    "tertiary-container": "#fcdc43",
+                    "secondary-dim": "#6063ee",
+                    "primary-fixed-dim": "#c4ec00",
+                    "surface-bright": "#2c2c2c",
+                    "on-secondary": "#080079",
+                    "on-secondary-container": "#ccccff",
+                    "primary": "#f4ffc6",
+                    "error-container": "#b92902",
+                    "surface-container-lowest": "#000000",
+                    "surface-container-highest": "#262626",
+                    "on-primary": "#546600",
+                    "surface-variant": "#262626",
+                    "background": "#0e0e0e",
+                    "secondary-fixed-dim": "#bdbeff",
+                    "inverse-primary": "#546600",
+                    "inverse-on-surface": "#565554",
+                    "primary-container": "#d1fc00",
+                    "primary-dim": "#c7ef00",
+                    "surface-container": "#1a1919",
+                    "on-tertiary-container": "#5c4e00",
+                    "on-surface": "#ffffff",
+                    "on-error": "#450900",
+                    "tertiary-fixed": "#fcdc43",
+                    "on-error-container": "#ffd2c8",
+                    "on-primary-container": "#4c5d00",
+                    "tertiary-dim": "#edce35",
+                    "surface": "#0e0e0e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-50 w-full flex justify-between items-center px-6 h-16 bg-[#0e0e0e] backdrop-blur-xl">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#d1fc00]" data-icon="menu">menu</span>
+<h1 class="font-headline font-bold text-[#d1fc00] text-xl tracking-tighter">Collective</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white/60 hover:bg-white/5 transition-colors p-2 rounded-lg" data-icon="search">search</span>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a focused male student wearing a minimalist black hoodie in a dark modern setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApCscyk6vnzbSyjWPDbXdtifXK5Y2gRM7pJxKf4NvQZgwWSExKfQdrzJDVTDUYYwKmE7WOgiZjLxvDpdGvOV5zUBNY8aia_ALJX98EfjNsGRvx6U5H4ofVuA8kMJFU9BG8y3GuOUpQ14Mt8Z1crQlX0nNSdROAwvoZpetcLFnxZYJUcxkhG2busL5qfKMYwXnBHTvP-L-ItTOTSrN22xksQyYmmuSARSsVq-tK0R7oRglesGubIajAo4iSmnMLaofUtQ5Lk04GnO8z"/>
+</div>
+</div>
+</header>
+<main class="pt-20 pb-28 px-4 md:px-8 max-w-5xl mx-auto">
+<!-- Group Header Section -->
+<section class="mb-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2 py-0.5 bg-secondary-container text-secondary text-[10px] font-bold tracking-widest uppercase rounded">ACTIVE NOW</span>
+</div>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight text-white mb-4">Quantum Physics Collective</h2>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<div class="flex -space-x-3">
+<img class="w-8 h-8 rounded-full border-2 border-surface" data-alt="User avatar 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9uaNs6nq4LZs4fuzvFF77OfszrHp-rKXfrvNrp2e1Wr5-fVLy8LDoJ1OdbkPTYL8wfCG5HkmX9fKTTwkAUipJtyTzNi-y6NF-l6IcCuHBCYrW5dy1KTZkci1o5ZO07cLFpC-L1KKaFPahHEm_Y96H2BOBFuzLt6i6Qk2xrlI_TC8gEVG8t7HX2UuhN20FddZjuPj7MjpGTlKqLnLMTyb7v00pOSMqac_13W1Jojbt7gQFP7dxD1DbMapIRYFckJ675oxz1SUZEcVp"/>
+<img class="w-8 h-8 rounded-full border-2 border-surface" data-alt="User avatar 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGRmERp84MMaXu18zObttoh9dZ-59QvrKAKAJl-bFpnk_sH_fPWcVSUxt5BWOOyCW18XsSWTf8LKzedi1H5ibueTmW0RkCnYt79G80I9rQ3xO0Gscm6rRLwXzfhI2KnSVyoKbk8eQ6ofub0r1GunGweEMHUknMJZDji6mdNkexKuFkvN25r7xop8z2cwauobRTOMZAfAYQ3dSWHsLh2HYg_Sb-8eoBKGbcS9S889gOJHsSsDr4WvjcDctAeaUN-nQq_5xLScU09mY0"/>
+<img class="w-8 h-8 rounded-full border-2 border-surface" data-alt="User avatar 3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYRaS_McH0Gzj54j12rPX3-AKEYa3rdw7tQ4-LaaIoWKUk0H7xRMJ92k3qVEVSVyTM1asaBtqVNV-N7nWGpAFjw1KNewHoE98JH58budOBQwcBZv2c57RhT2BvLWmSxlla1EgM2HC0PTE_ZW2HdB2bL0tpmL1wRiPMvBlaxIN8xixjnuYTwMbuBxP7d1l1sTLwHUl6Re5mxdt_wdOAyFpqo9ux_MoehcMKdmJrFLDGtrObKra9PY8iVX3tOZGs7aGOcIn1haIcq-qK"/>
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-surface-container-high flex items-center justify-center text-[10px] font-bold">+128</div>
+</div>
+<span class="text-sm font-medium tracking-tight">1,242 Researchers &amp; Students</span>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="bg-primary-container text-on-primary-container px-5 py-2.5 rounded-lg font-bold text-sm hover:scale-95 transition-all shadow-[0px_0px_12px_rgba(209,252,0,0.3)]">Invite Peer</button>
+<button class="bg-white/5 text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-white/10 transition-all">About</button>
+</div>
+</div>
+</section>
+<!-- Shared Resources: Horizontal Scroll -->
+<section class="mb-12">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline text-xl font-semibold tracking-tight">Shared Resources</h3>
+<a class="text-primary-container text-xs font-bold uppercase tracking-widest" href="#">View All</a>
+</div>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar pb-4">
+<!-- Resource Card 1 -->
+<div class="min-w-[280px] bg-surface-container-low p-5 rounded-xl group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="w-12 h-12 bg-secondary-container/20 rounded-lg flex items-center justify-center mb-4 text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+</div>
+<h4 class="font-bold text-lg text-white mb-1">Schrödinger’s Cat Notes</h4>
+<p class="text-on-surface-variant text-sm mb-4">PDF • 12.4 MB • Updated 2h ago</p>
+<div class="flex items-center gap-2">
+<img class="w-5 h-5 rounded-full" data-alt="Profile of Sarah Jenkins" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkc-laznABGUqigv6N3RDl6QtM25qPaYmRoXp-6kbh0xD8FbXsF8pVJxfz2EvBcsw2aZYyKD1684k4NmrU7g0TYsusuJyzFWn0a8T2Hf1U58RBbtfJwzVTo-G4qTlsAHVaYtVzzEKbGzI4Y0l0g0pE8YWr5llwOQof25b9rPKjwMoH9BKHfxpskdSC-wlqNUZPY8hsu_tgCKMNZnLbw0cHsmJv7lBYyOFFTOJaVqztD6Ee48XfDwSbCUjwmnP5FatIlJEkJYr3C6fL"/>
+<span class="text-xs text-white/40">Uploaded by Sarah J.</span>
+</div>
+</div>
+<!-- Resource Card 2 -->
+<div class="min-w-[280px] bg-surface-container-low p-5 rounded-xl group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="w-12 h-12 bg-primary-container/10 rounded-lg flex items-center justify-center mb-4 text-primary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="video_library">video_library</span>
+</div>
+<h4 class="font-bold text-lg text-white mb-1">Entanglement Visualized</h4>
+<p class="text-on-surface-variant text-sm mb-4">MP4 • 85.0 MB • Updated 1d ago</p>
+<div class="flex items-center gap-2">
+<img class="w-5 h-5 rounded-full" data-alt="Profile of David Wu" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMr6g5MGzK3YGibSH1cAdOgU_k4LDBzJN_laJAKlADEr6spuR5wF3gQT2g8eGtFk-meYE3QFnkKPUy3b54MdcNjz_E5HuwsymzbrdNEMsSI04GuoBqCYnFeIYqt2wD8thTMjybV__xjE3aog5oXsamSvuoVI31zcY3z1IcczZg8y2kq_uBhmaQH7vnDpgNilKnHXNSrLegZiMMPaU9OLRHRvOyLI6pX81T0ksZfHpchrJ5rqYf6yU20ZXznrMj3POivIusoyGmcxpA"/>
+<span class="text-xs text-white/40">Uploaded by David W.</span>
+</div>
+</div>
+<!-- Resource Card 3 -->
+<div class="min-w-[280px] bg-surface-container-low p-5 rounded-xl group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="w-12 h-12 bg-tertiary-container/10 rounded-lg flex items-center justify-center mb-4 text-tertiary-fixed group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+</div>
+<h4 class="font-bold text-lg text-white mb-1">Simulated Wave States</h4>
+<p class="text-on-surface-variant text-sm mb-4">ZIP • 4.2 MB • Updated 3d ago</p>
+<div class="flex items-center gap-2">
+<img class="w-5 h-5 rounded-full" data-alt="Profile of Elena Kovac" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8hHpVE7H-wzeA5dGKxG2bu4x71hxfe6UgzQmgJYmhB8jPQaV0jc8qEMt--bKV9y4xnOLUAM5LRt8bQoH6aXZJpU19P8Q0p_9Y1KaXk13mXSp2-iMCtV9zFJydIScCfri-V8qwzaqDFHngQF8cC83AlbajDHxvQv96_HpKfgH9fA8k_etCHBf9Yu95-Ipt0Q6wBfthQiCLz3GuPBHjzCoxyP4fvmxYdqbHwEVg7CkzIMBYSB1F44Z9cOU4JGJxrPoNzPfW9fNB7wfN"/>
+<span class="text-xs text-white/40">Uploaded by Elena K.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Live Discussion Feed -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+<div class="lg:col-span-2">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-2 h-2 rounded-full bg-primary-container animate-pulse shadow-[0_0_8px_#d1fc00]"></div>
+<h3 class="font-headline text-xl font-semibold tracking-tight">Live Discussion</h3>
+</div>
+<div class="space-y-6">
+<!-- Pinned Insight -->
+<div class="bg-primary-container/10 border-l-2 border-primary-container p-6 rounded-r-xl">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-lg object-cover" data-alt="Professor style avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAaSXFtXigGq_BVzRVNgW2INt_DgRpnVGLsnb8KF2aMWmpzDT5pb79XeYfYh3pkO1z-3W6grgfZdWbeZw5mvqYnzElZSYV3zqXb6zR4wpnfTuYnR18Zk8bwmXetpGa_2UxesiiW9A9oK-BW2Xr--6n_6IDNW5UtCHpwj-hwKvReOq5fIu-PxJ1StNKUnYCHrEa_8ioCTtX8-jtnIH6A3ZojZ9fz6XOP7xXck4ykN7AheIzY7JSSZ8IbZedz7Drq-Ct8E2E2XcqnSYe"/>
+<div>
+<h5 class="text-white font-bold text-sm">Prof. Julian Vane</h5>
+<p class="text-white/40 text-[10px] uppercase tracking-wider">Moderator • 10m ago</p>
+</div>
+</div>
+<span class="flex items-center gap-1 text-primary-container text-[10px] font-black uppercase tracking-tighter bg-primary-container/20 px-2 py-1 rounded">
+<span class="material-symbols-outlined text-[14px]" data-icon="push_pin" style="font-variation-settings: 'FILL' 1;">push_pin</span> PINNED INSIGHT
+                            </span>
+</div>
+<p class="text-primary-fixed leading-relaxed font-medium">The key takeaway from the Copenhagen interpretation is that a system remains in superposition until an interaction occurs. This isn't just theory—it's the bedrock of quantum computing.</p>
+</div>
+<!-- Regular Message 1 -->
+<div class="flex gap-4">
+<img class="w-10 h-10 rounded-lg object-cover shrink-0" data-alt="Student Sarah" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXzc1lU6vsnc_yYj63UsTh2ygStYgm54Q0BP2fp7P6LW204ldnm7wvUabNOWIqYqBsFeXzwms_WrSaD2u-GCSzLOmYvYMPlA99Rz3_HL5QTKU61-6Cme7TABE7HyFeuEyIt23b2X7cioXfqyHBBw1-o4PtADoTsI_nE25LpGp-YqzhvupIBO9G7ANSMMVscPth1qX0KQStTyAGRvNzpk_Tk2dhCMkYud671Pgcgex5yV9dcQnPkEYY4FsBYQY4DBhwva3bND9jdEAF"/>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-bold text-sm text-white">Sarah Jenkins</span>
+<span class="text-on-surface-variant text-[10px]">2:45 PM</span>
+</div>
+<div class="bg-surface-container p-4 rounded-xl rounded-tl-none">
+<p class="text-on-surface text-sm leading-relaxed">Wait, so if we can't observe it without collapsing the wave, how do we verify the superposition in the first place? Is it purely mathematical inference?</p>
+</div>
+</div>
+</div>
+<!-- Regular Message 2 -->
+<div class="flex gap-4">
+<img class="w-10 h-10 rounded-lg object-cover shrink-0" data-alt="Student David" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa5RlspR_3b0WD5Hzo-sqdm0w1zjRTX3Df3W7pcooEK9tmdlkdtNJHBZLUsVvh4P91Ny7i2ZhyhyVIYxJnwwVs7SuZX9gIoRtLEbltDZYIU6jvgxDUfM9nC1-rsBiCs-flRm9gVjYOZ1NFeE9GjRJEHRW66nsd83TbS0Yy-W-S3zmuZsmbCrclJpLT483xP0PUIT8AjfgGS-pVTHUmxYl-8wpdtd1jDKdGJ7atwqEUinOPz8CJFDzdvSuM2FUzpG1iauAFLrV5cRN1"/>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-bold text-sm text-white">David Wu</span>
+<span class="text-on-surface-variant text-[10px]">2:48 PM</span>
+</div>
+<div class="bg-surface-container p-4 rounded-xl rounded-tl-none">
+<p class="text-on-surface text-sm leading-relaxed">Interference patterns! Even if we don't 'look' at which path the particle takes, the fact that it interferes with itself shows it was in multiple states simultaneously. Check out the resources section, I uploaded a visualization for this.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sidebar Stats / Featured -->
+<aside class="space-y-6">
+<div class="bg-surface-container-low p-6 rounded-xl">
+<h4 class="font-bold text-sm text-white/40 uppercase tracking-widest mb-4">Circle Metadata</h4>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="text-sm text-on-surface-variant">Knowledge Level</span>
+<span class="text-sm font-bold text-secondary">Advanced</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-sm text-on-surface-variant">Pulse Rate</span>
+<span class="text-sm font-bold text-primary-container">98% High</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-sm text-on-surface-variant">Active Quests</span>
+<span class="text-sm font-bold text-white">3</span>
+</div>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl h-48 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Abstract vibrant quantum visualization with neon light trails in dark space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9KmJn-DDuTr0xADlG3lGpDUT1nuYlWFnZdQKMKTozwrt9AyzJUKj4CgCVkSuCUex52uFXWqDS5vwbMSWwmaipiD-W8rDAlEgmWXL7YeuyU_iHfWfOZeW8p-7EqCwp-1BogKToFRC_eXCVmSmOm3MkBv9zMxP6rfgazjievX4ahHv01MUwT3PTiIHnXnPql2k1aPLATcxBwbUpuDZfZIl5K1M3mJd8BzZ0rH3YGkEGzn1f2d-78-QGRHlHiq7-z6zQTIxM1ccl42WE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black to-transparent flex flex-col justify-end p-5">
+<p class="text-[10px] font-black text-primary-container uppercase tracking-widest mb-1">Featured Event</p>
+<h4 class="font-bold text-white">Quantum Computing Lab Live</h4>
+<p class="text-white/60 text-xs mt-1">Starts in 4h 20m</p>
+</div>
+</div>
+</aside>
+</section>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-primary-container text-on-primary-container rounded-lg flex items-center justify-center shadow-[0px_0px_24px_rgba(209,252,0,0.5)] z-40 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-2xl font-bold" data-icon="add">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-[#000000]/80 backdrop-blur-xl flex justify-around items-center px-4 py-3 pb-safe shadow-[0px_-24px_48px_rgba(0,0,0,0.8)]">
+<a class="flex flex-col items-center justify-center text-white/40 p-2 hover:text-white/80 transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="architecture">architecture</span>
+<span class="font-['Plus_Jakarta_Sans'] font-medium text-[10px] uppercase tracking-[0.05em]">Forge</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 p-2 hover:text-white/80 transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="analytics">analytics</span>
+<span class="font-['Plus_Jakarta_Sans'] font-medium text-[10px] uppercase tracking-[0.05em]">Pulse</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#d1fc00] bg-[#d1fc00]/10 rounded-lg p-2 shadow-[0px_0px_12px_rgba(209,252,0,0.3)] active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="groups">groups</span>
+<span class="font-['Plus_Jakarta_Sans'] font-medium text-[10px] uppercase tracking-[0.05em]">Collective</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 p-2 hover:text-white/80 transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="workspace_premium">workspace_premium</span>
+<span class="font-['Plus_Jakarta_Sans'] font-medium text-[10px] uppercase tracking-[0.05em]">Elite</span>
+</a>
+</nav>
+</body></html>

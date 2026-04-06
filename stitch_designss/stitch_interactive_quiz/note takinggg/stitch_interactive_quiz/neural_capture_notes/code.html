@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Neural Capture | Kortex AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#bdbeff",
+                    "primary-fixed": "#d1fc00",
+                    "error": "#ff7351",
+                    "tertiary-container": "#fcdc43",
+                    "on-surface-variant": "#adaaaa",
+                    "primary-dim": "#c7ef00",
+                    "surface-container": "#1a1919",
+                    "on-background": "#ffffff",
+                    "inverse-surface": "#fcf8f8",
+                    "surface-container-high": "#201f1f",
+                    "secondary-dim": "#6063ee",
+                    "on-tertiary-fixed": "#473b00",
+                    "surface-tint": "#f4ffc6",
+                    "tertiary-fixed-dim": "#edce35",
+                    "on-surface": "#ffffff",
+                    "on-error-container": "#ffd2c8",
+                    "tertiary-fixed": "#fcdc43",
+                    "on-secondary-fixed": "#160bae",
+                    "on-primary-fixed": "#3c4a00",
+                    "secondary": "#9093ff",
+                    "on-primary-fixed-variant": "#556800",
+                    "on-error": "#450900",
+                    "outline-variant": "#494847",
+                    "on-secondary": "#080079",
+                    "background": "#0e0e0e",
+                    "on-primary-container": "#4c5d00",
+                    "on-tertiary-fixed-variant": "#675700",
+                    "surface-container-lowest": "#000000",
+                    "surface": "#0e0e0e",
+                    "error-dim": "#d53d18",
+                    "on-primary": "#546600",
+                    "surface-bright": "#2c2c2c",
+                    "on-tertiary": "#665600",
+                    "surface-container-highest": "#262626",
+                    "primary": "#f4ffc6",
+                    "primary-container": "#d1fc00",
+                    "primary-fixed-dim": "#c4ec00",
+                    "on-secondary-fixed-variant": "#3a3ac8",
+                    "surface-container-low": "#131313",
+                    "error-container": "#b92902",
+                    "outline": "#777575",
+                    "on-tertiary-container": "#5c4e00",
+                    "secondary-container": "#2f2ebe",
+                    "inverse-primary": "#546600",
+                    "tertiary-dim": "#edce35",
+                    "on-secondary-container": "#ccccff",
+                    "inverse-on-surface": "#565554",
+                    "surface-variant": "#262626",
+                    "tertiary": "#ffeb9c",
+                    "surface-dim": "#0e0e0e",
+                    "secondary-fixed": "#cdcdff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #f4ffc6 0%, #d1fc00 100%);
+        }
+        .glow-trace {
+            box-shadow: 0 0 15px rgba(209, 252, 0, 0.3);
+        }
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #0e0e0e; }
+        ::-webkit-scrollbar-thumb { background: #262626; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #d1fc00; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-gradient-to-b from-[#1a1919] to-[#0e0e0e] flex items-center justify-between px-6 h-20 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#d1fc00] text-3xl" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<h1 class="text-2xl font-bold tracking-tighter text-[#d1fc00] font-['Plus_Jakarta_Sans']">Neural Capture</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-8 text-sm font-semibold tracking-tight uppercase">
+<a class="text-[#d1fc00] hover:text-[#d1fc00] transition-colors duration-200" href="#">Forge</a>
+<a class="text-white/60 hover:text-[#d1fc00] transition-colors duration-200" href="#">Pulse</a>
+<a class="text-white/60 hover:text-[#d1fc00] transition-colors duration-200" href="#">Brain</a>
+<a class="text-white/60 hover:text-[#d1fc00] transition-colors duration-200" href="#">Elite</a>
+</nav>
+<button class="material-symbols-outlined text-white/60 hover:text-[#d1fc00] active:scale-95 transition-all">search</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Left Column: Quick Capture & Lexicon -->
+<div class="md:col-span-7 space-y-8">
+<!-- Quick Capture -->
+<section class="bg-surface-container rounded-xl p-1 overflow-hidden relative group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/20 to-transparent opacity-0 group-focus-within:opacity-100 transition-opacity duration-500"></div>
+<div class="relative bg-surface p-6 rounded-[10px]">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-label-md font-bold uppercase tracking-[0.1em] text-secondary">Quick Capture</h2>
+<span class="flex items-center gap-2 text-[10px] text-white/40">
+<span class="w-2 h-2 rounded-full bg-primary-container glow-trace animate-pulse"></span>
+                            ACTIVE SYNC
+                        </span>
+</div>
+<textarea class="w-full bg-surface-container-highest rounded-lg p-4 text-on-surface border-none focus:ring-0 focus:ring-offset-0 min-h-[160px] resize-none placeholder:text-white/20 font-medium" placeholder="Stream of consciousness... Enter triggers and thoughts here."></textarea>
+<div class="mt-4 flex justify-between items-center">
+<div class="flex gap-2">
+<button class="p-2 rounded-lg bg-surface-container-high text-white/60 hover:text-primary-container transition-colors">
+<span class="material-symbols-outlined text-sm">attachment</span>
+</button>
+<button class="p-2 rounded-lg bg-surface-container-high text-white/60 hover:text-primary-container transition-colors">
+<span class="material-symbols-outlined text-sm">mic</span>
+</button>
+</div>
+<button class="kinetic-gradient text-on-primary-container px-6 py-2 rounded-lg font-bold text-sm tracking-tight active:scale-95 transition-transform">
+                            PROCESS THOUGHT
+                        </button>
+</div>
+</div>
+</section>
+<!-- Personal Lexicon -->
+<section class="space-y-4">
+<div class="flex justify-between items-end">
+<div>
+<h2 class="text-3xl font-extrabold tracking-tighter text-white">Personal Lexicon</h2>
+<p class="text-white/40 text-sm mt-1">AI-refined conceptual database.</p>
+</div>
+<button class="text-primary-container text-sm font-bold flex items-center gap-2 hover:opacity-80">
+                        ADD TERM <span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<!-- Lexicon Card 1 -->
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-secondary/40 hover:border-secondary transition-all">
+<div class="flex justify-between items-start mb-3">
+<h3 class="text-xl font-bold text-secondary">Heuristic Analysis</h3>
+<span class="text-[10px] bg-secondary/10 text-secondary px-2 py-1 rounded font-bold">COGNITIVE PSYCH</span>
+</div>
+<p class="text-on-surface/80 text-sm leading-relaxed mb-4">
+                            A problem-solving approach that employs a practical method not guaranteed to be optimal or perfect, but sufficient for immediate goals.
+                        </p>
+<div class="bg-surface-container-highest/50 p-3 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm">auto_awesome</span>
+<p class="text-xs italic text-white/60">"Mental shortcuts that lighten the cognitive load."</p>
+</div>
+</div>
+<!-- Lexicon Card 2 -->
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-primary-container/40 hover:border-primary-container transition-all">
+<div class="flex justify-between items-start mb-3">
+<h3 class="text-xl font-bold text-primary-container">Quantum Decoupling</h3>
+<span class="text-[10px] bg-primary-container/10 text-primary-container px-2 py-1 rounded font-bold">PHYSICS</span>
+</div>
+<p class="text-on-surface/80 text-sm leading-relaxed mb-4">
+                            The process where a quantum system loses its probabilistic nature through interaction with the external environment.
+                        </p>
+<div class="bg-surface-container-highest/50 p-3 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm">auto_awesome</span>
+<p class="text-xs italic text-white/60">"The transition from the quantum world to classical reality."</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Saved Insights Feed -->
+<aside class="md:col-span-5">
+<div class="sticky top-24 space-y-6">
+<div class="bg-surface-container rounded-2xl p-6 border border-white/5">
+<h2 class="text-xl font-bold tracking-tight flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">bolt</span>
+                        Saved Insights
+                    </h2>
+<div class="space-y-6">
+<!-- Insight item -->
+<div class="group cursor-pointer">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-secondary">smart_toy</span>
+</div>
+<span class="text-[10px] font-bold text-white/40 uppercase tracking-widest">AI Tutor Snippet • 2h ago</span>
+</div>
+<div class="pl-11 border-l border-white/10 group-hover:border-primary-container transition-colors">
+<p class="text-sm text-on-surface/70 leading-relaxed italic">
+                                    "...the key difference between deductive and inductive reasoning lies in the certainty of the conclusion relative to the premises."
+                                </p>
+<div class="mt-3 flex gap-2">
+<span class="text-[10px] px-2 py-0.5 rounded-full bg-surface-container-highest text-white/40">Logic</span>
+<span class="text-[10px] px-2 py-0.5 rounded-full bg-surface-container-highest text-white/40">Philosophy</span>
+</div>
+</div>
+</div>
+<!-- Insight item -->
+<div class="group cursor-pointer">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-primary-container">auto_graph</span>
+</div>
+<span class="text-[10px] font-bold text-white/40 uppercase tracking-widest">Synthesis Engine • 5h ago</span>
+</div>
+<div class="pl-11 border-l border-white/10 group-hover:border-primary-container transition-colors">
+<p class="text-sm text-on-surface/70 leading-relaxed italic">
+                                    "Your recent notes on 'Neural Plasticity' correlate 84% with last month's session on 'Adaptive Learning Algorithms'."
+                                </p>
+<div class="mt-3 flex gap-2">
+<span class="text-[10px] px-2 py-0.5 rounded-full bg-surface-container-highest text-white/40">Neuroscience</span>
+</div>
+</div>
+</div>
+<!-- Visual Callout Card -->
+<div class="relative rounded-xl overflow-hidden aspect-video group mt-8">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="abstract flowing 3D particles in neon lime and purple colors against a dark background symbolizing neural connections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiOqLVREpWAGoR3n4dlN0ejl_bZcrX7HJbl-3Ex_WIP8US4oAwu4wi3EeXR5m436smHaisYLCWIb2MYVUzZTv24thZUBdNMCjQBkd8Qi85aUA3oPoH0KZGoGB1xsGelNVZW_Z94-BcOKSR_5ENClpSAjpn9KdfVl4Poe0UllsRyLc6ERezZSzkSG6_Wzsemj8msC-qSqvoTvvDnqt9oisKyic_pPe9ogDdCOaTuGO9lVXJ9_aE8XvqxMwuIkeNzXLgMIXTtFyGjku_"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-4 flex flex-col justify-end">
+<p class="text-xs font-bold text-primary-container tracking-tighter">ELITE PERFORMANCE</p>
+<h4 class="text-sm font-bold text-white">Upgrade to Neural Pro for real-time semantic mapping.</h4>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Sessions Widget -->
+<div class="bg-surface-container-low rounded-xl p-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary-container shadow-[0_0_10px_#d1fc00]"></div>
+<span class="text-xs font-bold text-white/60">3 Nodes Syncing</span>
+</div>
+<span class="text-[10px] text-white/20 font-mono tracking-tighter">0.004ms LATENCY</span>
+</div>
+</div>
+</aside>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-[#0e0e0e]/80 backdrop-blur-xl border-t border-white/10 flex justify-around items-center h-20 px-4 pb-4 rounded-t-xl shadow-[0px_-12px_24px_rgba(0,0,0,0.6)]">
+<div class="flex flex-col items-center justify-center text-[#d1fc00] bg-[#d1fc00]/10 rounded-xl px-4 py-1 active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined">school</span>
+<span class="text-[10px] uppercase tracking-[0.05em] font-medium font-['Plus_Jakarta_Sans']">Forge</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/40 px-4 py-1 hover:bg-white/5 transition-all active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined">insights</span>
+<span class="text-[10px] uppercase tracking-[0.05em] font-medium font-['Plus_Jakarta_Sans']">Pulse</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/40 px-4 py-1 hover:bg-white/5 transition-all active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined">memory</span>
+<span class="text-[10px] uppercase tracking-[0.05em] font-medium font-['Plus_Jakarta_Sans']">Brain</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/40 px-4 py-1 hover:bg-white/5 transition-all active:scale-90 duration-150 cursor-pointer">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] uppercase tracking-[0.05em] font-medium font-['Plus_Jakarta_Sans']">Elite</span>
+</div>
+</nav>
+<!-- Contextual FAB - suppressed on this detailed page as per instructions, but kept for main capture visibility on small screens if needed -->
+<button class="fixed bottom-24 right-6 w-14 h-14 kinetic-gradient rounded-full shadow-2xl flex items-center justify-center text-on-primary-container md:hidden active:scale-90 transition-transform z-40">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+</button>
+</body></html>
